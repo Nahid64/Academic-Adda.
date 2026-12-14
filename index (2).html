@@ -1,0 +1,2038 @@
+<!DOCTYPE html>
+<html lang="bn" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>একাডেমি আড্ডা | Play to PhD PDF বই, বই কেনাবেচা, রুটিন, চাকরি, অ্যাডমিশন ও নোটিশ</title>
+    <meta name="description" content="একাডেমি আড্ডা — প্লে থেকে পিএইচডি (Play to PhD) সকল শ্রেণির PDF পাঠ্যবই, পুরাতন বই কেনাবেচা ও বিনিময়, ক্লাস রুটিন, চাকরির বিজ্ঞপ্তি, অ্যাডমিশন বিজ্ঞপ্তি এবং নোটিশ বোর্ড।">
+    <meta name="keywords" content="একাডেমি আড্ডা, Academy Adda, Play to PhD PDF Books, Old Book Buy Sell Exchange Bangladesh, Class Routine, Job Circular, Admission Circular, Notice Board">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://putlrtvkarlfotdhmbou.supabase.co/">
+
+    <!-- Open Graph / Social SEO -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="একাডেমি আড্ডা | Play to PhD Library, Exchange, Routines, Jobs, Admissions & Notices">
+    <meta property="og:description" content="সকল শ্রেণির পিডিএফ পাঠ্যবই, পুরাতন বই কেনাবেচা, ক্লাস রুটিন, চাকরি, অ্যাডমিশন এবং নোটিশের নির্ভরযোগ্য প্ল্যাটফর্ম।">
+
+    <!-- Google Fonts: Hind Siliguri & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Supabase JS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- SEO Schema Markup: WebSite & EducationalOrganization -->
+    <script type="application/ld+json" id="main-schema">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "একাডেমি আড্ডা",
+          "url": "https://putlrtvkarlfotdhmbou.supabase.co/",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://putlrtvkarlfotdhmbou.supabase.co/?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "EducationalOrganization",
+          "name": "একাডেমি আড্ডা (Academy Adda)",
+          "description": "প্লে থেকে পিএইচডি পর্যায়ের শিক্ষার্থীদের জন্য বিনামূল্যে পিডিএফ পাঠ্যবই, পুরাতন বই কেনাবেচা, ক্লাস রুটিন, চাকরির বিজ্ঞপ্তি, অ্যাডমিশন বিজ্ঞপ্তি এবং নোটিশের ডিজিটাল প্ল্যাটফর্ম।"
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json" id="article-schema"></script>
+
+    <style>
+        /* Theme tokens for Light, Eye-Comfort Read Mode, and Dark Mode */
+        :root, [data-theme="light"] {
+            --bg-page: #f8fafc;
+            --bg-surface: #ffffff;
+            --bg-soft: #eff6ff;
+            --text-primary: #0f172a;
+            --text-muted: #475569;
+            --border-color: #e2e8f0;
+            --brand-bg: #2563eb;
+            --brand-hover: #1d4ed8;
+            --brand-text: #ffffff;
+        }
+
+        [data-theme="read"] {
+            --bg-page: #f4ecd8;
+            --bg-surface: #fbf6ea;
+            --bg-soft: #efe3c6;
+            --text-primary: #2c2216;
+            --text-muted: #5c4b37;
+            --border-color: #dfd0b2;
+            --brand-bg: #9a5b13;
+            --brand-hover: #7c470b;
+            --brand-text: #ffffff;
+        }
+
+        [data-theme="dark"] {
+            --bg-page: #0b1120;
+            --bg-surface: #111827;
+            --bg-soft: #1e293b;
+            --text-primary: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border-color: #1f2937;
+            --brand-bg: #3b82f6;
+            --brand-hover: #2563eb;
+            --brand-text: #ffffff;
+        }
+
+        body {
+            font-family: 'Hind Siliguri', 'Inter', sans-serif;
+            background-color: var(--bg-page);
+            color: var(--text-primary);
+            transition: background-color 0.2s ease, color 0.2s ease;
+            overflow-x: hidden;
+        }
+
+        .surface-card {
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+        }
+
+        .bg-accent-soft {
+            background-color: var(--bg-soft);
+        }
+
+        .text-muted {
+            color: var(--text-muted);
+        }
+
+        .border-theme {
+            border-color: var(--border-color);
+        }
+
+        .btn-brand {
+            background-color: var(--brand-bg);
+            color: var(--brand-text);
+            transition: all 0.2s ease;
+        }
+        .btn-brand:hover {
+            background-color: var(--brand-hover);
+        }
+
+        /* Scrolling Notice Ticker */
+        .marquee-wrapper {
+            overflow: hidden;
+            white-space: nowrap;
+        }
+        .marquee-content {
+            display: inline-block;
+            padding-left: 100%;
+            animation: marqueeScroll 28s linear infinite;
+        }
+        .marquee-wrapper:hover .marquee-content {
+            animation-play-state: paused;
+        }
+        @keyframes marqueeScroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        }
+
+        /* Hide scrollbars on horizontal navigation tab bar */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* Editorial Article Prose */
+        .article-prose p {
+            margin-bottom: 1.15rem;
+            line-height: 1.85;
+            font-size: 1.05rem;
+        }
+        @media (min-width: 640px) {
+            .article-prose p {
+                font-size: 1.125rem;
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Toast Message Banner -->
+    <div id="toast-box" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 bg-slate-900 text-white px-4 py-3 rounded-xl shadow-xl text-sm font-medium border border-slate-700">
+        <i class="fa-solid fa-circle-check text-emerald-400"></i>
+        <span id="toast-message">সম্পন্ন হয়েছে</span>
+    </div>
+
+    <!-- ========================================================= -->
+    <!-- 1. PUBLIC WEBSITE VIEW                                    -->
+    <!-- ========================================================= -->
+    <div id="public-app" class="flex-1 flex flex-col">
+
+        <!-- Top Scrolling Notice Bar -->
+        <div class="bg-blue-700 text-white text-xs sm:text-sm py-1.5 px-3 border-b border-blue-800">
+            <div class="max-w-7xl mx-auto flex items-center gap-2.5">
+                <span class="bg-amber-400 text-slate-950 font-bold px-2 py-0.5 rounded-md text-[11px] sm:text-xs shrink-0 flex items-center gap-1">
+                    <i class="fa-solid fa-bullhorn"></i> নোটিশ
+                </span>
+                <div class="marquee-wrapper flex-1 font-medium" id="notice-ticker">
+                    <div class="marquee-content" id="notice-marquee-text"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Single-Row Header: Brand (Left) + Live Search (Center) + Light/Read/Dark Mode (Right) -->
+        <header class="surface-card sticky top-0 z-40 border-x-0 border-t-0 backdrop-blur-md bg-opacity-95">
+            <div class="max-w-7xl mx-auto px-2.5 sm:px-4 py-2 flex items-center justify-between gap-1.5 sm:gap-3">
+                <!-- Brand Mark & Name (Always returns to Home / books) -->
+                <a href="#tab-books" onclick="goHomeFromHeader(event)" title="হোম পেজে যান" class="flex items-center gap-2 shrink-0 group cursor-pointer">
+                    <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl btn-brand flex items-center justify-center text-sm sm:text-lg shadow-sm shrink-0 group-hover:scale-105 transition">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <div class="leading-tight">
+                        <span class="font-bold text-xs sm:text-base md:text-lg block tracking-tight">একাডেমি আড্ডা</span>
+                        <span class="hidden md:block text-[11px] text-muted">Play to PhD Library, Exchange, Routines, Jobs & Admissions</span>
+                    </div>
+                </a>
+
+                <!-- Interactive Live Search Input + Clear + Instant Results Dropdown -->
+                <div id="global-search-wrapper" class="relative flex-1 max-w-md min-w-0 mx-1">
+                    <div class="relative flex items-center">
+                        <i class="fa-solid fa-magnifying-glass absolute left-2.5 sm:left-3 text-muted text-xs pointer-events-none"></i>
+                        <input type="text" id="global-search" oninput="handleSearch(this.value)" onfocus="handleSearchFocus()"
+                               placeholder="বই, বই কেনাবেচা, রুটিন, চাকরি বা অ্যাডমিশন খুঁজুন..."
+                               class="w-full pl-7 sm:pl-9 pr-7 py-1.5 sm:py-2 rounded-xl border border-theme bg-accent-soft text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 transition">
+                        <button type="button" id="clear-global-search-btn" onclick="clearGlobalSearch()" title="সার্চ মুছুন"
+                                class="hidden absolute right-2 text-muted hover:text-blue-600 p-0.5 cursor-pointer">
+                            <i class="fa-solid fa-circle-xmark text-xs sm:text-sm"></i>
+                        </button>
+                    </div>
+                    <div id="global-search-results"
+                         class="hidden absolute left-0 right-0 mt-1.5 surface-card rounded-2xl shadow-2xl border border-theme max-h-80 overflow-y-auto z-50 divide-y divide-slate-200 dark:divide-slate-800"></div>
+                </div>
+
+                <!-- Light / Read / Dark Theme Switcher -->
+                <div class="flex items-center gap-0.5 sm:gap-1 bg-slate-200/60 dark:bg-slate-800/60 p-0.5 sm:p-1 rounded-xl border border-theme shrink-0">
+                    <button type="button" id="btn-theme-light" onclick="setTheme('light')" class="px-2 py-1 sm:px-2.5 sm:py-1.5 rounded-lg text-xs font-semibold flex items-center gap-1 transition cursor-pointer" title="Light Mode">
+                        <i class="fa-solid fa-sun text-amber-500"></i>
+                        <span class="hidden lg:inline">Light</span>
+                    </button>
+                    <button type="button" id="btn-theme-read" onclick="setTheme('read')" class="px-2 py-1 sm:px-2.5 sm:py-1.5 rounded-lg text-xs font-semibold flex items-center gap-1 transition cursor-pointer" title="Eye-Comfort Read Mode">
+                        <i class="fa-solid fa-book-open text-amber-700"></i>
+                        <span class="hidden lg:inline">Read</span>
+                    </button>
+                    <button type="button" id="btn-theme-dark" onclick="setTheme('dark')" class="px-2 py-1 sm:px-2.5 sm:py-1.5 rounded-lg text-xs font-semibold flex items-center gap-1 transition cursor-pointer" title="Dark Mode">
+                        <i class="fa-solid fa-moon text-indigo-400"></i>
+                        <span class="hidden lg:inline">Dark</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="bg-accent-soft border-b border-theme py-7 sm:py-10 px-4">
+            <div class="max-w-4xl mx-auto text-center space-y-3">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-blue-600/10 text-blue-600">
+                    <i class="fa-solid fa-sparkles"></i> একাডেমি আড্ডা — স্মার্ট লার্নিং ও কমিউনিটি প্ল্যাটফর্ম
+                </span>
+                <h1 class="text-2xl sm:text-4xl font-bold tracking-tight leading-snug">
+                    একাডেমি আড্ডা — প্লে থেকে পিএইচডি বই, কেনাবেচা, রুটিন, চাকরি, অ্যাডমিশন ও নোটিশ
+                </h1>
+                <p class="text-xs sm:text-base text-muted max-w-2xl mx-auto leading-relaxed">
+                    নিচের যেকোনো নেভিগেশন ট্যাবে ক্লিক করে সঙ্গে সঙ্গে সেকশন বদলান—PDF পাঠ্যবই, পুরাতন বই কেনাবেচা, ক্লাস রুটিন, চাকরি, অ্যাডমিশন এবং নোটিশ সব সেকশনেই ইন্টারেক্টিভ ডেমো ও বিস্তারিত পড়ার সুবিধা রয়েছে।
+                </p>
+            </div>
+        </section>
+
+        <!-- Interactive Navigation Bar -->
+        <nav aria-label="প্রধান নেভিগেশন" class="max-w-7xl w-full mx-auto px-3 sm:px-4 pt-5">
+            <div role="tablist" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2 border-b border-theme">
+                <button type="button" role="tab" onclick="switchTab('books')" id="tab-books" class="tab-btn btn-brand px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap flex items-center gap-2 shrink-0 cursor-pointer">
+                    <i class="fa-solid fa-file-pdf"></i> PDF পাঠ্যবই
+                </button>
+                <button type="button" role="tab" onclick="switchTab('exchange')" id="tab-exchange" class="tab-btn surface-card px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap flex items-center gap-2 shrink-0 cursor-pointer">
+                    <i class="fa-solid fa-book-bookmark"></i> পুরাতন বই কেনাবেচা
+                </button>
+                <button type="button" role="tab" onclick="switchTab('routines')" id="tab-routines" class="tab-btn surface-card px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap flex items-center gap-2 shrink-0 cursor-pointer">
+                    <i class="fa-solid fa-calendar-days"></i> ক্লাস রুটিন
+                </button>
+                <button type="button" role="tab" onclick="switchTab('jobs')" id="tab-jobs" class="tab-btn surface-card px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap flex items-center gap-2 shrink-0 cursor-pointer">
+                    <i class="fa-solid fa-briefcase"></i> চাকরি
+                </button>
+                <button type="button" role="tab" onclick="switchTab('admissions')" id="tab-admissions" class="tab-btn surface-card px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap flex items-center gap-2 shrink-0 cursor-pointer">
+                    <i class="fa-solid fa-user-graduate"></i> অ্যাডমিশন
+                </button>
+                <button type="button" role="tab" onclick="switchTab('notices')" id="tab-notices" class="tab-btn surface-card px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap flex items-center gap-2 shrink-0 cursor-pointer">
+                    <i class="fa-solid fa-bullhorn"></i> নোটিশ
+                </button>
+            </div>
+        </nav>
+
+        <!-- Main Content Sections -->
+        <main class="max-w-7xl w-full mx-auto px-3 sm:px-4 py-6 flex-1">
+
+            <!-- SECTION 1: PDF পাঠ্যবই -->
+            <section id="section-books" class="public-section space-y-5">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                        <h2 class="text-lg sm:text-xl font-bold">PDF পাঠ্যবই (Play to PhD)</h2>
+                        <p class="text-xs sm:text-sm text-muted">স্তর অনুযায়ী ফিল্টার করে ডেমো ও সংগৃহীত PDF পাঠ্যবই দেখুন</p>
+                    </div>
+                    <select id="book-level-filter" onchange="renderPublicData()" class="surface-card px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-blue-500 cursor-pointer">
+                        <option value="ALL">সকল স্তর (Play to PhD)</option>
+                        <option value="Play-Primary">প্লে – প্রাথমিক (Class 1–5)</option>
+                        <option value="Secondary">মাধ্যমিক (Class 6–10 / SSC)</option>
+                        <option value="Higher-Secondary">উচ্চ মাধ্যমিক (Class 11–12 / HSC)</option>
+                        <option value="Undergraduate">স্নাতক (Honours / Degree / Engineering)</option>
+                        <option value="Masters">স্নাতকোত্তর (Masters)</option>
+                        <option value="PhD-Research">পিএইচডি ও গবেষণা (PhD & Research)</option>
+                    </select>
+                </div>
+                <div id="books-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+            </section>
+
+            <!-- SECTION 2: পুরাতন বই কেনাবেচা -->
+            <section id="section-exchange" class="public-section hidden space-y-5">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                        <h2 class="text-lg sm:text-xl font-bold">পুরাতন বই কেনাবেচা ও বিনিময়</h2>
+                        <p class="text-xs sm:text-sm text-muted">বই বিক্রি, বিনিময়, দান বা প্রয়োজনীয় বইয়ের ইনপুট ফর্ম ও ডেমো তালিকা</p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2">
+                        <select id="exchange-filter" onchange="renderPublicData()" class="surface-card px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-blue-500 cursor-pointer">
+                            <option value="ALL">সব ধরন</option>
+                            <option value="বিক্রয় (Sell)">বিক্রয় (Sell)</option>
+                            <option value="বিনিময় (Exchange)">বিনিময় (Exchange)</option>
+                            <option value="বিনামূল্যে দান (Free)">বিনামূল্যে দান (Free)</option>
+                            <option value="বই প্রয়োজন (Wanted)">বই প্রয়োজন (Wanted)</option>
+                        </select>
+                        <button type="button" onclick="toggleExchangeComposer()" class="btn-brand px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-2 shadow-sm cursor-pointer">
+                            <i class="fa-solid fa-plus"></i> ফর্ম দেখান / লুকান
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Interactive Exchange Form -->
+                <div id="exchange-composer-box" class="surface-card rounded-2xl p-4 sm:p-5 space-y-4">
+                    <div class="flex items-center justify-between border-b border-theme pb-2.5">
+                        <h3 class="font-bold text-sm sm:text-base flex items-center gap-2">
+                            <i class="fa-solid fa-pen-to-square text-blue-600"></i> পুরাতন বই কেনাবেচা / বিনিময় / অনুরোধ ইনপুট
+                        </h3>
+                        <span class="text-xs text-muted">তাৎক্ষণিক যুক্ত হয়</span>
+                    </div>
+                    <form onsubmit="submitInlineExchangeBook(event)" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                        <input type="text" name="book_title" required placeholder="বইয়ের নাম (যেমন: উচ্চতর গণিত ১ম পত্র) *" class="px-3.5 py-2.5 rounded-xl border border-theme bg-accent-soft text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <input type="text" name="level" required placeholder="শ্রেণি / স্তর (যেমন: HSC / Honours) *" class="px-3.5 py-2.5 rounded-xl border border-theme bg-accent-soft text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <select name="exchange_type" class="px-3.5 py-2.5 rounded-xl border border-theme bg-accent-soft text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 cursor-pointer">
+                            <option value="বিক্রয় (Sell)">বিক্রয় (Sell)</option>
+                            <option value="বিনিময় (Exchange)">বিনিময় (Exchange)</option>
+                            <option value="বিনামূল্যে দান (Free)">বিনামূল্যে দান (Free)</option>
+                            <option value="বই প্রয়োজন (Wanted)">বই প্রয়োজন (Wanted)</option>
+                        </select>
+                        <input type="text" name="condition" placeholder="মূল্য বা অবস্থা (যেমন: ১৮০ টাকা / ভালো)" class="px-3.5 py-2.5 rounded-xl border border-theme bg-accent-soft text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <input type="text" name="location" required placeholder="এলাকা / ক্যাম্পাস *" class="px-3.5 py-2.5 rounded-xl border border-theme bg-accent-soft text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <input type="text" name="contact_info" required placeholder="যোগাযোগের নম্বর বা তথ্য *" class="px-3.5 py-2.5 rounded-xl border border-theme bg-accent-soft text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <div class="sm:col-span-2 lg:col-span-3 flex justify-end">
+                            <button type="submit" class="btn-brand px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-2 cursor-pointer">
+                                <i class="fa-solid fa-paper-plane"></i> তালিকায় যুক্ত করুন
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <div id="exchange-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+            </section>
+
+            <!-- SECTION 3: ক্লাস রুটিন -->
+            <section id="section-routines" class="public-section hidden space-y-5">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                        <h2 class="text-lg sm:text-xl font-bold">ক্লাস ও একাডেমিক রুটিন</h2>
+                        <p class="text-xs sm:text-sm text-muted">স্তর অনুযায়ী ফিল্টার করে ডেমো ও আপডেটেড রুটিন দেখুন</p>
+                    </div>
+                    <select id="routine-group-filter" onchange="renderPublicData()" class="surface-card px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-blue-500 cursor-pointer">
+                        <option value="ALL">সকল স্তর</option>
+                        <option value="School & College">School & College</option>
+                        <option value="University">University</option>
+                        <option value="Research & PhD">Research & PhD</option>
+                    </select>
+                </div>
+                <div id="routines-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+            </section>
+
+            <!-- SECTION 4: চাকরি -->
+            <section id="section-jobs" class="public-section hidden space-y-5">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                        <h2 class="text-lg sm:text-xl font-bold">চাকরির বিজ্ঞপ্তি</h2>
+                        <p class="text-xs sm:text-sm text-muted">ক্যাটাগরি ফিল্টার করুন, বুকমার্ক করুন অথবা কার্ডে ক্লিক করে পূর্ণাঙ্গ ব্লগ/নিউজ পেজ পড়ুন</p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2">
+                        <button type="button" onclick="setJobSectorFilter('ALL')" id="job-filter-ALL" class="job-sector-btn btn-brand px-3 py-1.5 rounded-xl text-xs font-semibold cursor-pointer">সব চাকরি</button>
+                        <button type="button" onclick="setJobSectorFilter('সরকারি ও স্বায়ত্তশাসিত')" id="job-filter-সরকারি ও স্বায়ত্তশাসিত" class="job-sector-btn surface-card px-3 py-1.5 rounded-xl text-xs font-semibold cursor-pointer">সরকারি</button>
+                        <button type="button" onclick="setJobSectorFilter('শিক্ষা ও গবেষণা')" id="job-filter-শিক্ষা ও গবেষণা" class="job-sector-btn surface-card px-3 py-1.5 rounded-xl text-xs font-semibold cursor-pointer">শিক্ষা ও গবেষণা</button>
+                    </div>
+                </div>
+                <div id="jobs-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+            </section>
+
+            <!-- SECTION 5: অ্যাডমিশন -->
+            <section id="section-admissions" class="public-section hidden space-y-5">
+                <!-- Prominent Admission Banner Image -->
+                <div class="surface-card rounded-2xl overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center">
+                    <div class="md:col-span-5 h-52 md:h-full overflow-hidden bg-slate-200 dark:bg-slate-800">
+                        <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1200&q=80"
+                             alt="অ্যাডমিশন ও ভর্তি তথ্য একাডেমি আড্ডা"
+                             onerror="this.src='https://placehold.co/800x450/2563eb/ffffff?text=Academy+Adda+Admission'"
+                             class="w-full h-full object-cover">
+                    </div>
+                    <div class="md:col-span-7 p-5 sm:p-6 space-y-2.5">
+                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-purple-500/15 text-purple-700 dark:text-purple-400">
+                            <i class="fa-solid fa-user-graduate"></i> অ্যাডমিশন কর্নার
+                        </span>
+                        <h2 class="text-xl sm:text-2xl font-bold leading-snug">অ্যাডমিশন ও ভর্তি বিজ্ঞপ্তি</h2>
+                        <p class="text-xs sm:text-sm text-muted leading-relaxed">
+                            বিশ্ববিদ্যালয়, কলেজ, ইঞ্জিনিয়ারিং ও বিভিন্ন ভর্তি পরীক্ষার ইন্টারেক্টিভ ডেমো ও আপডেটেড অ্যাডমিশন বিজ্ঞপ্তি দেখুন। যেকোনো কার্ডে ক্লিক করলে পূর্ণাঙ্গ ব্লগ/নিউজ ভিউতে বিস্তারিত পড়তে পারবেন।
+                        </p>
+                    </div>
+                </div>
+                <div id="admissions-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+            </section>
+
+            <!-- SECTION 6: নোটিশ -->
+            <section id="section-notices" class="public-section hidden space-y-5">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                        <h2 class="text-lg sm:text-xl font-bold">নোটিশ বোর্ড</h2>
+                        <p class="text-xs sm:text-sm text-muted">যেকোনো নোটিশে ক্লিক করে ছবি ও বড় ডেসক্রিপশনসহ সম্পূর্ণ পেজ পড়ুন</p>
+                    </div>
+                    <span class="px-3 py-1.5 rounded-xl bg-blue-600/10 text-blue-600 text-xs font-semibold w-fit">
+                        <i class="fa-solid fa-bullhorn mr-1"></i> নোটিশ সেগমেন্ট
+                    </span>
+                </div>
+                <div id="notices-list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+            </section>
+
+        </main>
+
+        <!-- Clean SEO Footer -->
+        <footer class="surface-card border-x-0 border-b-0 py-6 px-4 mt-8">
+            <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-muted">
+                <div class="font-semibold flex items-center gap-2">
+                    <i class="fa-solid fa-graduation-cap text-blue-600"></i>
+                    <span>একাডেমি আড্ডা (Play to PhD)</span>
+                </div>
+                <div>
+                    &copy; <span id="year"></span> একাডেমি আড্ডা • সর্বস্বত্ব সংরক্ষিত
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- ========================================================= -->
+    <!-- 2. FULL-PAGE BLOG / ARTICLE READER VIEW (#article/...)    -->
+    <!-- ========================================================= -->
+    <div id="article-reader-app" class="hidden min-h-screen flex-col">
+        <header class="surface-card sticky top-0 z-40 border-x-0 border-t-0 backdrop-blur-md bg-opacity-95">
+            <div class="max-w-4xl mx-auto px-3 sm:px-4 py-2.5 flex items-center justify-between gap-2">
+                <button type="button" onclick="closeArticleReader()" class="px-3 py-1.5 sm:px-4 sm:py-2 rounded-xl surface-card hover:border-blue-500 text-xs sm:text-sm font-semibold flex items-center gap-2 transition cursor-pointer">
+                    <i class="fa-solid fa-arrow-left text-blue-600"></i>
+                    <span>মূল পাতায় ফিরে যান</span>
+                </button>
+
+                <div class="flex items-center gap-2">
+                    <button type="button" onclick="copyArticleLink()" class="px-3 py-1.5 sm:py-2 rounded-xl surface-card text-xs font-semibold flex items-center gap-1.5 hover:border-blue-500 transition cursor-pointer" title="লিংক কপি করুন">
+                        <i class="fa-solid fa-share-nodes text-blue-600"></i>
+                        <span class="hidden sm:inline">শেয়ার / কপি</span>
+                    </button>
+                    <div class="flex items-center gap-0.5 bg-slate-200/60 dark:bg-slate-800/60 p-0.5 sm:p-1 rounded-xl border border-theme">
+                        <button type="button" onclick="setTheme('light')" class="reader-theme-light px-2 py-1 rounded-lg text-xs font-semibold transition cursor-pointer" title="Light Mode">
+                            <i class="fa-solid fa-sun text-amber-500"></i>
+                        </button>
+                        <button type="button" onclick="setTheme('read')" class="reader-theme-read px-2 py-1 rounded-lg text-xs font-semibold transition cursor-pointer" title="Read Mode">
+                            <i class="fa-solid fa-book-open text-amber-700"></i>
+                        </button>
+                        <button type="button" onclick="setTheme('dark')" class="reader-theme-dark px-2 py-1 rounded-lg text-xs font-semibold transition cursor-pointer" title="Dark Mode">
+                            <i class="fa-solid fa-moon text-indigo-400"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="max-w-4xl w-full mx-auto px-4 py-6 sm:py-9 flex-1 space-y-8">
+            <article id="article-reader-content" class="surface-card rounded-2xl sm:rounded-3xl p-5 sm:p-9 space-y-6"></article>
+
+            <section class="space-y-4">
+                <h3 class="text-lg sm:text-xl font-bold flex items-center gap-2">
+                    <i class="fa-solid fa-newspaper text-blue-600"></i> আরও পড়ুন (চাকরি, অ্যাডমিশন ও নোটিশ)
+                </h3>
+                <div id="related-articles-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+            </section>
+        </main>
+
+        <footer class="surface-card border-x-0 border-b-0 py-5 px-4 text-center text-xs text-muted">
+            &copy; <span id="reader-year"></span> একাডেমি আড্ডা • সর্বস্বত্ব সংরক্ষিত
+        </footer>
+    </div>
+
+    <!-- ========================================================= -->
+    <!-- 3. HIDDEN ADMIN PANEL (#admin, /admin, ?route=admin)      -->
+    <!-- ========================================================= -->
+    <div id="admin-app" class="hidden min-h-screen bg-slate-950 text-slate-100 flex-col">
+
+        <!-- Login Screen (Password: 4066THN) -->
+        <div id="admin-login-view" class="flex-1 flex items-center justify-center p-4">
+            <div class="w-full max-w-md bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6">
+                <div class="text-center space-y-2">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-600 text-white flex items-center justify-center text-2xl mx-auto shadow-lg">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold text-white">অ্যাডমিন প্যানেল লগইন</h2>
+                    <p class="text-xs sm:text-sm text-slate-400">নিরাপদ প্রবেশের জন্য নির্ধারিত অ্যাডমিন পাসওয়ার্ড দিন</p>
+                </div>
+
+                <form onsubmit="handleAdminLogin(event)" class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1.5">অ্যাডমিন পাসওয়ার্ড</label>
+                        <div class="relative">
+                            <input type="password" id="admin-password-input" required placeholder="••••••••"
+                                   class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            <button type="button" onclick="togglePasswordVisibility()" class="absolute right-3.5 top-3 text-slate-400 hover:text-white cursor-pointer">
+                                <i id="pwd-eye-icon" class="fa-solid fa-eye"></i>
+                            </button>
+                        </div>
+                        <p id="admin-login-error" class="text-rose-400 text-xs mt-1.5 hidden">ভুল পাসওয়ার্ড! অনুগ্রহ করে সঠিক পাসওয়ার্ড দিন।</p>
+                    </div>
+                    <button type="submit" class="w-full py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm transition shadow-lg cursor-pointer">
+                        ড্যাশবোর্ডে প্রবেশ করুন <i class="fa-solid fa-arrow-right ml-1"></i>
+                    </button>
+                </form>
+
+                <div class="text-center pt-2 border-t border-slate-800">
+                    <a href="#tab-books" onclick="exitAdminRoute(); return false;" class="text-xs text-slate-400 hover:text-blue-400">
+                        <i class="fa-solid fa-arrow-left mr-1"></i> মূল ওয়েবসাইটে ফিরে যান
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Authenticated Admin Dashboard (Full CRUD: Create, Read, Update, Delete) -->
+        <div id="admin-dashboard-view" class="hidden flex-1 flex-col">
+            <header class="bg-slate-900 border-b border-slate-800 px-4 py-3 sticky top-0 z-30">
+                <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex items-center gap-2.5">
+                        <span class="w-9 h-9 rounded-xl bg-blue-600 flex items-center justify-center text-white font-bold">
+                            <i class="fa-solid fa-sliders"></i>
+                        </span>
+                        <div>
+                            <h1 class="font-bold text-base sm:text-lg text-white">একাডেমি আড্ডা — অ্যাডমিন কন্ট্রোল (CRUD)</h1>
+                            <span id="supabase-status-badge" class="text-[11px] px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300">
+                                Supabase কানেক্ট হচ্ছে...
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <a href="#tab-books" onclick="exitAdminRoute(); return false;" class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-200">
+                            <i class="fa-solid fa-globe mr-1"></i> লাইভ সাইট
+                        </a>
+                        <button type="button" onclick="adminLogout()" class="px-3 py-1.5 rounded-xl bg-rose-600/20 hover:bg-rose-600 text-rose-300 hover:text-white text-xs font-semibold transition cursor-pointer">
+                            <i class="fa-solid fa-right-from-bracket mr-1"></i> লগআউট
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <div class="max-w-7xl w-full mx-auto px-4 py-6 space-y-6 flex-1">
+                <!-- Admin Tabs -->
+                <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2 border-b border-slate-800">
+                    <button type="button" onclick="switchAdminTab('circulars')" id="adm-tab-circulars" class="adm-tab-btn bg-blue-600 text-white px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold shrink-0 cursor-pointer">
+                        চাকরি, অ্যাডমিশন ও নোটিশ
+                    </button>
+                    <button type="button" onclick="switchAdminTab('books')" id="adm-tab-books" class="adm-tab-btn bg-slate-900 text-slate-300 px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold shrink-0 cursor-pointer">
+                        PDF পাঠ্যবই
+                    </button>
+                    <button type="button" onclick="switchAdminTab('routines')" id="adm-tab-routines" class="adm-tab-btn bg-slate-900 text-slate-300 px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold shrink-0 cursor-pointer">
+                        ক্লাস রুটিন
+                    </button>
+                    <button type="button" onclick="switchAdminTab('exchange')" id="adm-tab-exchange" class="adm-tab-btn bg-slate-900 text-slate-300 px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold shrink-0 cursor-pointer">
+                        পুরাতন বই কেনাবেচা
+                    </button>
+                    <button type="button" onclick="switchAdminTab('supabase')" id="adm-tab-supabase" class="adm-tab-btn bg-slate-900 text-emerald-400 border border-emerald-500/30 px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold shrink-0 cursor-pointer">
+                        <i class="fa-solid fa-database mr-1"></i> Supabase ও SQL
+                    </button>
+                </div>
+
+                <!-- ADMIN 1: CIRCULARS & NOTICES CRUD (circulars_notices) -->
+                <div id="adm-sec-circulars" class="adm-section grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 h-fit">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 id="adm-circular-form-title" class="font-bold text-base text-white">নতুন পোস্ট প্রকাশ করুন</h3>
+                            <button type="button" onclick="resetAdminForm('circulars')" class="text-xs text-slate-400 hover:text-white cursor-pointer">রিসেট</button>
+                        </div>
+                        <form id="adm-form-circulars" onsubmit="adminSaveItem(event, 'circulars')" class="space-y-3">
+                            <input type="hidden" name="edit_id" id="circulars-edit-id">
+                            <div class="grid grid-cols-2 gap-2">
+                                <select name="type" class="w-full px-3 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+                                    <option value="job">চাকরি (job)</option>
+                                    <option value="admission">অ্যাডমিশন (admission)</option>
+                                    <option value="notice">নোটিশ (notice)</option>
+                                </select>
+                                <input type="text" name="category" placeholder="ক্যাটাগরি (যেমন: শিক্ষা ও গবেষণা)" class="w-full px-3 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+                            </div>
+                            <input type="text" name="title" required placeholder="শিরোনাম *" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+                            <input type="text" name="summary" placeholder="সংক্ষিপ্ত সারসংক্ষেপ বা প্রতিষ্ঠান" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+                            <div class="grid grid-cols-2 gap-2">
+                                <input type="text" name="deadline" placeholder="শেষ তারিখ / প্রকাশের তারিখ" class="w-full px-3 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+                                <input type="text" name="meta_info" placeholder="মেটা তথ্য (পদ / আসন / স্মারক)" class="w-full px-3 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+                            </div>
+
+                            <div class="p-3 rounded-xl bg-slate-950 border border-slate-800 space-y-2">
+                                <label class="block text-xs font-semibold text-slate-300">ছবি (লিংক অথবা আপলোড)</label>
+                                <input type="text" name="image_url" id="circular-img-url" placeholder="ছবির URL (https://...) বা আপলোডকৃত ছবি" class="w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-xs text-white">
+                                <label class="cursor-pointer inline-flex px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-blue-400 items-center gap-1.5">
+                                    <i class="fa-solid fa-image"></i> ডিভাইস থেকে ছবি আপলোড
+                                    <input type="file" accept="image/*" class="hidden" onchange="handleAdminImageUpload(event, 'circular-img-url', 'circular-img-preview')">
+                                </label>
+                                <img id="circular-img-preview" class="hidden w-full h-32 object-cover rounded-lg border border-slate-700 mt-1" alt="Preview">
+                            </div>
+
+                            <textarea name="full_description" rows="6" required placeholder="বিস্তারিত বিবরণ (Full Blog/Article Content) *" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white"></textarea>
+                            <input type="url" name="external_link" placeholder="আবেদন বা অফিসিয়াল লিংক (ঐচ্ছিক)" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+                            <label class="flex items-center gap-2 text-xs text-slate-300 cursor-pointer">
+                                <input type="checkbox" name="is_ticker" class="rounded border-slate-700 bg-slate-950">
+                                টপ নোটিশ টিকারে দেখান
+                            </label>
+                            <button type="submit" id="adm-circular-submit-btn" class="w-full py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm cursor-pointer">পোস্ট প্রকাশ করুন</button>
+                        </form>
+                    </div>
+                    <div class="lg:col-span-2 bg-slate-900 border border-slate-800 rounded-2xl p-5">
+                        <h3 class="font-bold text-base mb-4 text-white">প্রকাশিত চাকরি, অ্যাডমিশন ও নোটিশসমূহ</h3>
+                        <div id="adm-list-circulars" class="space-y-3"></div>
+                    </div>
+                </div>
+
+                <!-- ADMIN 2: PDF BOOKS CRUD (pdf_resources) -->
+                <div id="adm-sec-books" class="adm-section hidden grid-cols-1 lg:grid-cols-3 gap-6">
+                    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 h-fit">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 id="adm-book-form-title" class="font-bold text-base text-white">নতুন PDF বই যুক্ত করুন</h3>
+                            <button type="button" onclick="resetAdminForm('books')" class="text-xs text-slate-400 hover:text-white cursor-pointer">রিসেট</button>
+                        </div>
+                        <form id="adm-form-books" onsubmit="adminSaveItem(event, 'books')" class="space-y-3">
+                            <input type="hidden" name="edit_id" id="books-edit-id">
+                            <input type="text" name="title" required placeholder="বইয়ের নাম *" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+                            <select name="level" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+                                <option value="Play-Primary">Play – Primary (Class 1–5)</option>
+                                <option value="Secondary">Secondary (Class 6–10)</option>
+                                <option value="Higher-Secondary">Higher Secondary (Class 11–12)</option>
+                                <option value="Undergraduate">Undergraduate (Honours/BSc)</option>
+                                <option value="Masters">Masters</option>
+                                <option value="PhD-Research">PhD & Research</option>
+                            </select>
+                            <input type="text" name="subject" required placeholder="বিষয় বা শ্রেণি *" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+                            <input type="url" name="pdf_url" required placeholder="PDF ডাউনলোড লিংক *" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+                            <textarea name="description" rows="2" placeholder="সংক্ষিপ্ত বিবরণ (ঐচ্ছিক)" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white"></textarea>
+                            <button type="submit" id="adm-book-submit-btn" class="w-full py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm cursor-pointer">বই সেভ করুন</button>
+                        </form>
+                    </div>
+                    <div class="lg:col-span-2 bg-slate-900 border border-slate-800 rounded-2xl p-5">
+                        <h3 class="font-bold text-base mb-4 text-white">লাইব্রেরির সকল বই</h3>
+                        <div id="adm-list-books" class="space-y-3"></div>
+                    </div>
+                </div>
+
+                <!-- ADMIN 3: ROUTINES CRUD (routines) -->
+                <div id="adm-sec-routines" class="adm-section hidden grid-cols-1 lg:grid-cols-3 gap-6">
+                    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 h-fit">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 id="adm-routine-form-title" class="font-bold text-base text-white">নতুন ক্লাস রুটিন যুক্ত করুন</h3>
+                            <button type="button" onclick="resetAdminForm('routines')" class="text-xs text-slate-400 hover:text-white cursor-pointer">রিসেট</button>
+                        </div>
+                        <form id="adm-form-routines" onsubmit="adminSaveItem(event, 'routines')" class="space-y-3">
+                            <input type="hidden" name="edit_id" id="routines-edit-id">
+                            <input type="text" name="title" required placeholder="রুটিনের শিরোনাম *" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+                            <select name="level" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+                                <option value="School & College">School & College</option>
+                                <option value="University">University</option>
+                                <option value="Research & PhD">Research & PhD</option>
+                            </select>
+                            <input type="text" name="updated_label" required placeholder="শ্রেণি / বিভাগ *" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+                            <textarea name="schedule_text" rows="4" required placeholder="সময়সূচি বিবরণ *" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white"></textarea>
+                            <input type="url" name="routine_url" placeholder="রুটিন PDF লিংক (ঐচ্ছিক)" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+                            <button type="submit" id="adm-routine-submit-btn" class="w-full py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm cursor-pointer">রুটিন সেভ করুন</button>
+                        </form>
+                    </div>
+                    <div class="lg:col-span-2 bg-slate-900 border border-slate-800 rounded-2xl p-5">
+                        <h3 class="font-bold text-base mb-4 text-white">প্রকাশিত রুটিনসমূহ</h3>
+                        <div id="adm-list-routines" class="space-y-3"></div>
+                    </div>
+                </div>
+
+                <!-- ADMIN 4: EXCHANGE CRUD (book_exchanges) -->
+                <div id="adm-sec-exchange" class="adm-section hidden bg-slate-900 border border-slate-800 rounded-2xl p-5">
+                    <h3 class="font-bold text-base mb-4 text-white">পুরাতন বই কেনাবেচা / বিনিময় তালিকা</h3>
+                    <div id="adm-list-exchange" class="space-y-3"></div>
+                </div>
+
+                <!-- ADMIN 5: SUPABASE CONFIG & ONE-CLICK COPYABLE SQL -->
+                <div id="adm-sec-supabase" class="adm-section hidden grid-cols-1 lg:grid-cols-2 gap-6">
+                    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 space-y-4">
+                        <h3 class="font-bold text-base text-white">Supabase API কানেকশন সেটিংস</h3>
+                        <form onsubmit="saveSupabaseConfig(event)" class="space-y-3">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-300 mb-1">Supabase Project URL</label>
+                                <input type="url" id="sb-url-input" required placeholder="https://putlrtvkarlfotdhmbou.supabase.co" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-300 mb-1">Supabase Publishable / Anon Key</label>
+                                <input type="text" id="sb-key-input" required placeholder="sb_publishable_..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+                            </div>
+                            <button type="submit" class="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm cursor-pointer">
+                                কানেক্ট ও সিঙ্ক করুন
+                            </button>
+                        </form>
+                    </div>
+
+                    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 space-y-3">
+                        <div class="flex items-center justify-between gap-2">
+                            <h3 class="font-bold text-base text-white">Supabase SQL স্ক্রিপ্ট</h3>
+                            <button type="button" onclick="copyAdminSqlScript()" class="px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold flex items-center gap-1.5 cursor-pointer">
+                                <i class="fa-regular fa-copy"></i> Copy SQL Script
+                            </button>
+                        </div>
+                        <textarea id="admin-sql-textarea" readonly rows="12" class="w-full p-3 rounded-xl bg-slate-950 border border-slate-800 text-emerald-400 font-mono text-xs focus:outline-none"></textarea>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Pre-configured Supabase connection defaults
+        const DEFAULT_SUPABASE_URL = "https://putlrtvkarlfotdhmbou.supabase.co";
+        const DEFAULT_SUPABASE_KEY = "sb_publishable_ZMV1Lpp0Jtv4W2d7wIy9Bg_5tuqQgHu";
+        const ADMIN_PASS = "4066THN";
+
+        const SUPABASE_SQL_CODE = `create extension if not exists pgcrypto;
+
+create table if not exists public.pdf_resources (
+  id uuid primary key default gen_random_uuid(),
+  title text not null,
+  level text not null,
+  subject text,
+  pdf_url text not null,
+  description text,
+  created_at timestamptz not null default now()
+);
+
+create table if not exists public.book_exchanges (
+  id uuid primary key default gen_random_uuid(),
+  book_title text not null,
+  exchange_type text not null default 'বিনিময় (Exchange)',
+  level text,
+  condition text,
+  location text,
+  contact_info text,
+  description text,
+  image_url text,
+  created_at timestamptz not null default now()
+);
+
+create table if not exists public.routines (
+  id uuid primary key default gen_random_uuid(),
+  title text not null,
+  level text not null,
+  routine_url text,
+  schedule_text text,
+  updated_label text,
+  created_at timestamptz not null default now()
+);
+
+create table if not exists public.circulars_notices (
+  id uuid primary key default gen_random_uuid(),
+  type text not null,
+  category text,
+  title text not null,
+  summary text,
+  full_description text,
+  image_url text,
+  external_link text,
+  deadline text,
+  meta_info text,
+  is_ticker boolean not null default false,
+  created_at timestamptz not null default now()
+);
+
+alter table public.pdf_resources enable row level security;
+alter table public.book_exchanges enable row level security;
+alter table public.routines enable row level security;
+alter table public.circulars_notices enable row level security;
+
+drop policy if exists "Public read pdf_resources" on public.pdf_resources;
+create policy "Public read pdf_resources" on public.pdf_resources for select using (true);
+
+drop policy if exists "Public read book_exchanges" on public.book_exchanges;
+create policy "Public read book_exchanges" on public.book_exchanges for select using (true);
+
+drop policy if exists "Public read routines" on public.routines;
+create policy "Public read routines" on public.routines for select using (true);
+
+drop policy if exists "Public read circulars_notices" on public.circulars_notices;
+create policy "Public read circulars_notices" on public.circulars_notices for select using (true);
+
+drop policy if exists "Public write pdf_resources" on public.pdf_resources;
+create policy "Public write pdf_resources" on public.pdf_resources for all using (true) with check (true);
+
+drop policy if exists "Public write book_exchanges" on public.book_exchanges;
+create policy "Public write book_exchanges" on public.book_exchanges for all using (true) with check (true);
+
+drop policy if exists "Public write routines" on public.routines;
+create policy "Public write routines" on public.routines for all using (true) with check (true);
+
+drop policy if exists "Public write circulars_notices" on public.circulars_notices;
+create policy "Public write circulars_notices" on public.circulars_notices for all using (true) with check (true);`;
+
+        // Rich demo data across every single section
+        const defaultData = {
+            circulars: [
+                {
+                    id: "c_notice_1",
+                    type: "notice",
+                    category: "নোটিশ বোর্ড",
+                    title: "ডেমো নোটিশ: একাডেমি আড্ডা ডিজিটাল লাইব্রেরি, বুক এক্সচেঞ্জ ও পরীক্ষার আপডেট",
+                    summary: "একাডেমি আড্ডা নোটিশ বোর্ডের একটি ডেমো পোস্ট",
+                    image_url: "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1200&q=80",
+                    full_description: "এটি একাডেমি আড্ডা নোটিশ বোর্ডের একটি ডেমো পোস্ট। অ্যাডমিন প্যানেল থেকে আপনি সহজেই এই নোটিশটি এডিট, ডিলিট বা নতুন নোটিশ যুক্ত করতে পারবেন।\n\nপ্লে থেকে পিএইচডি পর্যায়ের PDF পাঠ্যবই, পুরাতন বই কেনাবেচা, ক্লাস রুটিন, চাকরি এবং অ্যাডমিশন বিজ্ঞপ্তি আলাদা সেগমেন্টে সাজানো হয়েছে।\n\nযেকোনো নোটিশে ক্লিক করলে পূর্ণাঙ্গ ব্লগ/নিউজ ভিউতে বিস্তারিত তথ্য ও লিংক দেখা যাবে।",
+                    external_link: "https://nctb.gov.bd",
+                    deadline: "১৪ ডিসেম্বর ২০২৬",
+                    meta_info: "স্মারক নং: একাডেমি-আড্ডা/২০২৬/নোটিশ-০১",
+                    is_ticker: true
+                },
+                {
+                    id: "c_notice_2",
+                    type: "notice",
+                    category: "নোটিশ বোর্ড",
+                    title: "ডেমো নোটিশ: পুরাতন বই কেনাবেচা ও নতুন শিক্ষাবর্ষের নির্দেশিকা",
+                    summary: "পুরাতন বই কেনাবেচা ও বিনিময় সেগমেন্টের ডেমো নির্দেশিকা",
+                    image_url: "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=1200&q=80",
+                    full_description: "এটি নোটিশ বোর্ডের দ্বিতীয় ডেমো পোস্ট। শিক্ষার্থীরা পুরাতন বই কেনাবেচা ও বিনিময় ট্যাব থেকে সহজেই বইয়ের তালিকা যুক্ত বা অনুসন্ধান করতে পারেন।\n\nপরবর্তীতে আপনি অ্যাডমিন প্যানেলে প্রবেশ করে আসল নোটিশ, ছবি এবং বিস্তারিত বিবরণ প্রকাশ করতে পারবেন।",
+                    external_link: "",
+                    deadline: "১২ ডিসেম্বর ২০২৬",
+                    meta_info: "স্মারক নং: একাডেমি-আড্ডা/২০২৬/নোটিশ-০২",
+                    is_ticker: true
+                },
+                {
+                    id: "c_job_1",
+                    type: "job",
+                    category: "শিক্ষা ও গবেষণা",
+                    title: "ডেমো চাকরির বিজ্ঞপ্তি: প্রভাষক ও একাডেমিক কো-অর্ডিনেটর নিয়োগ ২০২৬",
+                    summary: "ডেমো শিক্ষা ও গবেষণা প্রতিষ্ঠান",
+                    image_url: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80",
+                    full_description: "এটি চাকরির বিজ্ঞপ্তির একটি ডেমো পোস্ট। এখানে ক্লিক করে আপনি পূর্ণাঙ্গ বিবরণ, যোগ্যতা, আবেদনের নিয়ম ও এক্সটার্নাল লিংক দেখতে পাচ্ছেন।\n\nপরে অ্যাডমিন প্যানেল থেকে আপনি আসল চাকরির বিজ্ঞপ্তি, ছবি এবং বিস্তারিত তথ্য যুক্ত করে এটি এডিট বা আপডেট করতে পারবেন।",
+                    external_link: "https://bangladesh.gov.bd",
+                    deadline: "৩০ ডিসেম্বর ২০২৬",
+                    meta_info: "২৫ টি পদ • শিক্ষাগত যোগ্যতা: স্নাতক ও স্নাতকোত্তর",
+                    is_ticker: false
+                },
+                {
+                    id: "c_job_2",
+                    type: "job",
+                    category: "সরকারি ও স্বায়ত্তশাসিত",
+                    title: "ডেমো চাকরির বিজ্ঞপ্তি: সহকারী প্রশাসনিক কর্মকর্তা ও রিসার্চ অফিসার",
+                    summary: "ডেমো ওয়েলফেয়ার ও পাবলিক সার্ভিস সেল",
+                    image_url: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=80",
+                    full_description: "এটি চাকরির সেগমেন্টের আরেকটি ইন্টারেক্টিভ ডেমো বিজ্ঞপ্তি। প্রয়োজনীয় যোগ্যতা, কাজের বিবরণ ও আবেদনের লিংক এখানে বিস্তারিতভাবে উপস্থাপন করা যায়।",
+                    external_link: "https://bangladesh.gov.bd",
+                    deadline: "০৫ জানুয়ারি ২০২৭",
+                    meta_info: "১৫ টি পদ • শিক্ষাগত যোগ্যতা: স্নাতক বা সমমান",
+                    is_ticker: false
+                },
+                {
+                    id: "c_adm_1",
+                    type: "admission",
+                    category: "ভর্তি ও একাডেমিক",
+                    title: "ডেমো অ্যাডমিশন বিজ্ঞপ্তি: স্নাতক (সম্মান) ও ইঞ্জিনিয়ারিং ভর্তি ২০২৬–২৭",
+                    summary: "ডেমো সমন্বিত ভর্তি কমিটি",
+                    image_url: "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1200&q=80",
+                    full_description: "এটি অ্যাডমিশন / ভর্তি বিজ্ঞপ্তির একটি ডেমো পোস্ট। ভর্তি পরীক্ষার সময়সূচি, যোগ্যতা ও অনলাইন আবেদনের নির্দেশিকা এখানে বড় আকারে দেখানো যায়।\n\nঅ্যাডমিন প্যানেল থেকে নতুন অ্যাডমিশন সার্কুলার ও ব্যানার ছবি যুক্ত করে সহজেই প্রকাশ করা যাবে।",
+                    external_link: "https://bangladesh.gov.bd",
+                    deadline: "১৫ জানুয়ারি ২০২৭",
+                    meta_info: "১,২০০ টি আসন • SSC ও HSC যোগ্যতা",
+                    is_ticker: false
+                },
+                {
+                    id: "c_adm_2",
+                    type: "admission",
+                    category: "ভর্তি ও একাডেমিক",
+                    title: "ডেমো অ্যাডমিশন বিজ্ঞপ্তি: স্নাতকোত্তর ও রিসার্চ ফেলোশিপ ভর্তি",
+                    summary: "ডেমো গ্র্যাজুয়েট অ্যাডমিশন বোর্ড",
+                    image_url: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80",
+                    full_description: "এটি অ্যাডমিশন সেগমেন্টের দ্বিতীয় ডেমো বিজ্ঞপ্তি। আবেদনের যোগ্যতা, ফি ও ভর্তির তারিখ এখানে বিস্তারিত পড়ার সুযোগ রয়েছে।",
+                    external_link: "https://bangladesh.gov.bd",
+                    deadline: "২৫ জানুয়ারি ২০২৭",
+                    meta_info: "৩৫০ টি আসন • স্নাতক ডিগ্রি",
+                    is_ticker: false
+                }
+            ],
+            books: [
+                { id: "b1", title: "ডেমো PDF বই: আমার বাংলা বই (প্রাথমিক স্তর)", level: "Play-Primary", subject: "Class 1–5 (NCTB Demo)", pdf_url: "https://nctb.gov.bd", description: "প্রাথমিক স্তরের ডেমো পাঠ্যবই" },
+                { id: "b2", title: "ডেমো PDF বই: পদার্থবিজ্ঞান ও উচ্চতর গণিত", level: "Secondary", subject: "Class 9–10 (SSC Demo)", pdf_url: "https://nctb.gov.bd", description: "মাধ্যমিক স্তরের ডেমো পাঠ্যবই" },
+                { id: "b3", title: "ডেমো PDF বই: তথ্য ও যোগাযোগ প্রযুক্তি", level: "Higher-Secondary", subject: "Class 11–12 (HSC Demo)", pdf_url: "https://nctb.gov.bd", description: "উচ্চ মাধ্যমিক স্তরের ডেমো পাঠ্যবই" },
+                { id: "b4", title: "ডেমো PDF বই: Algorithms & Data Structures", level: "Undergraduate", subject: "BSc Honours / Engineering Demo", pdf_url: "https://scholar.google.com", description: "স্নাতক পর্যায়ের রেফারেন্স" },
+                { id: "b5", title: "ডেমো PDF বই: Research Methodology & Thesis Guide", level: "PhD-Research", subject: "Masters & PhD Demo", pdf_url: "https://arxiv.org", description: "গবেষণা ও পিএইচডি গাইড" }
+            ],
+            routines: [
+                { id: "r1", title: "ডেমো রুটিন: HSC ও কলেজ শাখা সমন্বিত ক্লাস রুটিন", level: "School & College", updated_label: "কলেজ বিভাগ (সকাল ১০:০০ - দুপুর ২:৩০)", schedule_text: "রবি থেকে বৃহস্পতিবার নিয়মিত ক্লাস এবং শনিবার সাপ্তাহিক মূল্যায়ন পরীক্ষা। (ডেমো এন্ট্রি)", routine_url: "" },
+                { id: "r2", title: "ডেমো রুটিন: স্নাতক (সম্মান) সেমিস্টার ক্লাস ও ল্যাব রুটিন", level: "University", updated_label: "বিশ্ববিদ্যালয় একাডেমিক বিভাগ", schedule_text: "সকাল ৯:৩০ টায় তত্ত্বীয় ক্লাস এবং দুপুর ১:৩০ টায় ল্যাব সেশন। (ডেমো এন্ট্রি)", routine_url: "" },
+                { id: "r3", title: "ডেমো রুটিন: স্নাতকোত্তর ও PhD সেমিনার সূচি", level: "Research & PhD", updated_label: "গবেষণা সেল", schedule_text: "প্রতি সপ্তাহের সোম ও বুধবার গবেষণা সেমিনার ও থিসিস রিভিউ। (ডেমো এন্ট্রি)", routine_url: "" }
+            ],
+            exchange: [
+                { id: "e1", book_title: "ডেমো পুরাতন বই: উচ্চতর গণিত ১ম ও ২য় পত্র", level: "HSC / Class 11-12", exchange_type: "বিক্রয় (Sell)", condition: "১৮০ টাকা (ডেমো)", location: "মেঘনা ঘাট / সোনারগাঁও", contact_info: "01700-000001", description: "" },
+                { id: "e2", book_title: "ডেমো পুরাতন বই: Introduction to Algorithms", level: "Honours / BSc CSE", exchange_type: "বিনিময় (Exchange)", condition: "বইয়ের বদলে বই (ডেমো)", location: "ঢাকা ক্যাম্পাস এলাকা", contact_info: "01800-000002", description: "" },
+                { id: "e3", book_title: "ডেমো পুরাতন বই: মাধ্যমিক সাধারণ বিজ্ঞান গাইড", level: "Class 9-10", exchange_type: "বিনামূল্যে দান (Free)", condition: "বিনামূল্যে (ডেমো)", location: "নারায়ণগঞ্জ সদর", contact_info: "01900-000003", description: "" }
+            ]
+        };
+
+        let appData = loadLocalData();
+        let searchQuery = "";
+        let activeTab = "books";
+        let activeJobSector = "ALL";
+        let savedJobIds = loadSavedJobs();
+        let supabaseClient = null;
+
+        function getSupabaseUrl() {
+            return (localStorage.getItem("welfare_sb_url") || DEFAULT_SUPABASE_URL).trim();
+        }
+
+        function getSupabaseKey() {
+            return (localStorage.getItem("welfare_sb_key") || DEFAULT_SUPABASE_KEY).trim();
+        }
+
+        function loadLocalData() {
+            try {
+                const saved = localStorage.getItem("academy_adda_data_v3");
+                if (saved) return JSON.parse(saved);
+            } catch (e) {}
+            return JSON.parse(JSON.stringify(defaultData));
+        }
+
+        function saveLocalData() {
+            try {
+                localStorage.setItem("academy_adda_data_v3", JSON.stringify(appData));
+            } catch (e) {
+                showToast("স্টোরেজ পূর্ণ! ছবির সাইজ ছোট করে আবার চেষ্টা করুন।");
+            }
+        }
+
+        function loadSavedJobs() {
+            try {
+                return JSON.parse(localStorage.getItem("academy_adda_saved_jobs") || "[]");
+            } catch (e) {
+                return [];
+            }
+        }
+
+        function toggleSaveJob(event, jobId) {
+            event.stopPropagation();
+            const idx = savedJobIds.indexOf(String(jobId));
+            if (idx > -1) {
+                savedJobIds.splice(idx, 1);
+                showToast("সংরক্ষিত তালিকা থেকে সরানো হয়েছে");
+            } else {
+                savedJobIds.push(String(jobId));
+                showToast("বিজ্ঞপ্তিটি সংরক্ষণ করা হয়েছে!");
+            }
+            localStorage.setItem("academy_adda_saved_jobs", JSON.stringify(savedJobIds));
+            renderPublicData();
+        }
+
+        // =========================================================
+        // ROUTING
+        // =========================================================
+        function checkRoute() {
+            const path = window.location.pathname.toLowerCase();
+            const hash = window.location.hash;
+            const hashLower = hash.toLowerCase();
+            const params = new URLSearchParams(window.location.search);
+            const routeParam = (params.get("route") || "").toLowerCase();
+
+            const isAdminRoute =
+                path.endsWith("/admin") ||
+                path.endsWith("/admin/") ||
+                hashLower === "#admin" ||
+                routeParam === "admin";
+
+            const isArticleRoute = hashLower.startsWith("#article/");
+
+            const publicApp = document.getElementById("public-app");
+            const adminApp = document.getElementById("admin-app");
+            const readerApp = document.getElementById("article-reader-app");
+
+            if (isAdminRoute) {
+                publicApp.classList.add("hidden");
+                readerApp.classList.add("hidden");
+                readerApp.classList.remove("flex");
+                adminApp.classList.remove("hidden");
+                adminApp.classList.add("flex");
+                verifyAdminSession();
+            } else if (isArticleRoute) {
+                const parts = hash.replace(/^#article\//i, "").split("/");
+                const id = decodeURIComponent(parts.slice(1).length ? parts.slice(1).join("/") : parts[0]);
+                publicApp.classList.add("hidden");
+                adminApp.classList.add("hidden");
+                adminApp.classList.remove("flex");
+                readerApp.classList.remove("hidden");
+                readerApp.classList.add("flex");
+                renderArticleReader(id);
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            } else {
+                adminApp.classList.add("hidden");
+                adminApp.classList.remove("flex");
+                readerApp.classList.add("hidden");
+                readerApp.classList.remove("flex");
+                publicApp.classList.remove("hidden");
+
+                if (hashLower.startsWith("#tab-")) {
+                    const tabFromHash = hashLower.replace("#tab-", "");
+                    if (["books", "exchange", "routines", "jobs", "admissions", "notices"].includes(tabFromHash)) {
+                        activeTab = tabFromHash;
+                    }
+                }
+                applyActiveTabUI();
+                renderPublicData();
+            }
+        }
+
+        function openArticle(id) {
+            window.location.hash = `#article/${encodeURIComponent(id)}`;
+        }
+
+        function closeArticleReader() {
+            window.location.hash = `#tab-${activeTab}`;
+            checkRoute();
+        }
+
+        function exitAdminRoute() {
+            if (window.location.pathname.toLowerCase().includes("/admin")) {
+                window.history.pushState({}, "", "./");
+            }
+            window.location.hash = `#tab-${activeTab}`;
+            checkRoute();
+        }
+
+        // =========================================================
+        // THEME SWITCHER
+        // =========================================================
+        function setTheme(theme) {
+            document.documentElement.setAttribute("data-theme", theme);
+            localStorage.setItem("welfare_display_theme", theme);
+            ["light", "read", "dark"].forEach(t => {
+                const btn = document.getElementById(`btn-theme-${t}`);
+                if (btn) {
+                    if (t === theme) btn.classList.add("btn-brand", "shadow-sm");
+                    else btn.classList.remove("btn-brand", "shadow-sm");
+                }
+                document.querySelectorAll(`.reader-theme-${t}`).forEach(rBtn => {
+                    if (t === theme) rBtn.classList.add("btn-brand", "shadow-sm");
+                    else rBtn.classList.remove("btn-brand", "shadow-sm");
+                });
+            });
+        }
+
+        // =========================================================
+        // TABS, SEARCH, JOB SECTOR FILTER & BOOK EXCHANGE
+        // =========================================================
+        function applyActiveTabUI() {
+            document.querySelectorAll(".public-section").forEach(sec => sec.classList.add("hidden"));
+            const target = document.getElementById(`section-${activeTab}`);
+            if (target) target.classList.remove("hidden");
+
+            document.querySelectorAll(".tab-btn").forEach(btn => {
+                btn.classList.remove("btn-brand");
+                btn.classList.add("surface-card");
+                btn.setAttribute("aria-selected", "false");
+            });
+            const activeBtn = document.getElementById(`tab-${activeTab}`);
+            if (activeBtn) {
+                activeBtn.classList.remove("surface-card");
+                activeBtn.classList.add("btn-brand");
+                activeBtn.setAttribute("aria-selected", "true");
+            }
+        }
+
+        function switchTab(tabName) {
+            activeTab = tabName;
+            applyActiveTabUI();
+            renderPublicData();
+            if (window.location.hash !== `#tab-${tabName}`) {
+                history.replaceState(null, "", `#tab-${tabName}`);
+            }
+        }
+
+        function setJobSectorFilter(sector) {
+            activeJobSector = sector;
+            document.querySelectorAll(".job-sector-btn").forEach(btn => {
+                btn.classList.remove("btn-brand");
+                btn.classList.add("surface-card");
+            });
+            const active = document.getElementById(`job-filter-${sector}`);
+            if (active) {
+                active.classList.remove("surface-card");
+                active.classList.add("btn-brand");
+            }
+            renderPublicData();
+        }
+
+        function goHomeFromHeader(event) {
+            if (event) event.preventDefault();
+            clearGlobalSearch();
+            switchTab("books");
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        function clearGlobalSearch() {
+            const input = document.getElementById("global-search");
+            if (input) input.value = "";
+            searchQuery = "";
+            const clearBtn = document.getElementById("clear-global-search-btn");
+            if (clearBtn) clearBtn.classList.add("hidden");
+            const dropdown = document.getElementById("global-search-results");
+            if (dropdown) {
+                dropdown.classList.add("hidden");
+                dropdown.innerHTML = "";
+            }
+            renderPublicData();
+        }
+
+        function handleSearchFocus() {
+            if (searchQuery) {
+                renderSearchDropdown(searchQuery);
+            }
+        }
+
+        function openSearchResult(targetType, id) {
+            const dropdown = document.getElementById("global-search-results");
+            if (dropdown) dropdown.classList.add("hidden");
+            if (targetType === "article") {
+                openArticle(id);
+            } else {
+                switchTab(targetType);
+            }
+        }
+
+        function renderSearchDropdown(q) {
+            const dropdown = document.getElementById("global-search-results");
+            if (!dropdown) return;
+            if (!q) {
+                dropdown.classList.add("hidden");
+                dropdown.innerHTML = "";
+                return;
+            }
+
+            const matches = [];
+
+            (appData.books || []).forEach(b => {
+                const hay = `${b.title || ""} ${b.subject || ""} ${b.level || ""} ${b.description || ""}`.toLowerCase();
+                if (hay.includes(q)) {
+                    matches.push({
+                        label: "PDF পাঠ্যবই",
+                        title: b.title || "বই",
+                        sub: b.subject || b.level || "",
+                        action: `openSearchResult('books', '${escapeHTML(b.id)}')`
+                    });
+                }
+            });
+
+            (appData.exchange || []).forEach(ex => {
+                const hay = `${ex.book_title || ""} ${ex.level || ""} ${ex.exchange_type || ""} ${ex.location || ""} ${ex.condition || ""}`.toLowerCase();
+                if (hay.includes(q)) {
+                    matches.push({
+                        label: "বই কেনাবেচা",
+                        title: ex.book_title || "বই",
+                        sub: `${ex.exchange_type || ""} • ${ex.location || ""}`,
+                        action: `openSearchResult('exchange', '${escapeHTML(ex.id)}')`
+                    });
+                }
+            });
+
+            (appData.routines || []).forEach(r => {
+                const hay = `${r.title || ""} ${r.level || ""} ${r.updated_label || ""} ${r.schedule_text || ""}`.toLowerCase();
+                if (hay.includes(q)) {
+                    matches.push({
+                        label: "রুটিন",
+                        title: r.title || "রুটিন",
+                        sub: r.updated_label || r.level || "",
+                        action: `openSearchResult('routines', '${escapeHTML(r.id)}')`
+                    });
+                }
+            });
+
+            (appData.circulars || []).forEach(c => {
+                const hay = `${c.title || ""} ${c.summary || ""} ${c.category || ""} ${c.full_description || ""}`.toLowerCase();
+                if (hay.includes(q)) {
+                    const typeLabel = c.type === "job" ? "চাকরি" : (c.type === "admission" ? "অ্যাডমিশন" : "নোটিশ");
+                    matches.push({
+                        label: typeLabel,
+                        title: c.title || typeLabel,
+                        sub: c.summary || c.deadline || "",
+                        action: `openSearchResult('article', '${escapeHTML(c.id)}')`
+                    });
+                }
+            });
+
+            if (!matches.length) {
+                dropdown.innerHTML = `<div class="p-3.5 text-xs text-muted text-center">"${escapeHTML(q)}" এর সাথে মিলে এমন কিছু পাওয়া যায়নি।</div>`;
+                dropdown.classList.remove("hidden");
+                return;
+            }
+
+            dropdown.innerHTML = matches.slice(0, 8).map(m => `
+                <button type="button" onclick="${m.action}"
+                        class="w-full text-left px-3.5 py-2.5 hover:bg-accent-soft flex items-center justify-between gap-2 transition cursor-pointer">
+                    <div class="min-w-0">
+                        <p class="text-xs sm:text-sm font-semibold truncate">${escapeHTML(m.title)}</p>
+                        ${m.sub ? `<p class="text-[11px] text-muted truncate">${escapeHTML(m.sub)}</p>` : ""}
+                    </div>
+                    <span class="text-[10px] font-bold px-2 py-0.5 rounded-md bg-blue-600/10 text-blue-600 shrink-0">${escapeHTML(m.label)}</span>
+                </button>
+            `).join("");
+            dropdown.classList.remove("hidden");
+        }
+
+        function handleSearch(val) {
+            searchQuery = (val || "").trim().toLowerCase();
+            const clearBtn = document.getElementById("clear-global-search-btn");
+            if (clearBtn) {
+                clearBtn.classList.toggle("hidden", !searchQuery);
+            }
+            renderSearchDropdown(searchQuery);
+            renderPublicData();
+        }
+
+        document.addEventListener("click", function(e) {
+            const wrapper = document.getElementById("global-search-wrapper");
+            const dropdown = document.getElementById("global-search-results");
+            if (wrapper && dropdown && !wrapper.contains(e.target)) {
+                dropdown.classList.add("hidden");
+            }
+        });
+
+        function toggleExchangeComposer() {
+            const box = document.getElementById("exchange-composer-box");
+            if (box) box.classList.toggle("hidden");
+        }
+
+        async function submitInlineExchangeBook(e) {
+            e.preventDefault();
+            const fd = new FormData(e.target);
+            const newBook = {
+                id: "e_" + Date.now(),
+                book_title: fd.get("book_title"),
+                level: fd.get("level"),
+                exchange_type: fd.get("exchange_type"),
+                condition: fd.get("condition") || "আলোচনা সাপেক্ষে",
+                location: fd.get("location"),
+                contact_info: fd.get("contact_info"),
+                description: ""
+            };
+            appData.exchange.unshift(newBook);
+            saveLocalData();
+
+            if (supabaseClient) {
+                try {
+                    const { id, ...dbRow } = newBook;
+                    const { data } = await supabaseClient.from("book_exchanges").insert([dbRow]).select().single();
+                    if (data && data.id) {
+                        newBook.id = data.id;
+                        saveLocalData();
+                    }
+                } catch (err) {}
+            }
+
+            e.target.reset();
+            renderPublicData();
+            showToast("আপনার বই কেনাবেচা / বিনিময় পোস্ট যুক্ত হয়েছে!");
+        }
+
+        // =========================================================
+        // RENDER PUBLIC DATA
+        // =========================================================
+        function renderPublicData() {
+            const marqueeEl = document.getElementById("notice-marquee-text");
+            const tickerItems = appData.circulars.filter(c => c.type === "notice");
+            if (tickerItems.length > 0) {
+                marqueeEl.innerHTML = tickerItems.map(n => `
+                    <span onclick="openArticle('${escapeHTML(n.id)}')" class="cursor-pointer hover:underline hover:text-amber-200 transition">
+                        ★ ${escapeHTML(n.title)}
+                    </span>
+                `).join(`<span class="mx-4 opacity-60">|</span>`);
+            }
+
+            // 1. Books
+            const levelFilter = document.getElementById("book-level-filter").value;
+            const filteredBooks = appData.books.filter(b => {
+                const matchLevel = levelFilter === "ALL" || b.level === levelFilter;
+                const matchSearch = !searchQuery || (b.title || "").toLowerCase().includes(searchQuery) || (b.subject || "").toLowerCase().includes(searchQuery) || (b.level || "").toLowerCase().includes(searchQuery);
+                return matchLevel && matchSearch;
+            });
+            document.getElementById("books-grid").innerHTML = filteredBooks.length ? filteredBooks.map(b => `
+                <div class="surface-card rounded-2xl p-5 flex flex-col justify-between gap-4 hover:-translate-y-0.5 transition">
+                    <div class="space-y-2">
+                        <div class="flex items-center justify-between">
+                            <span class="px-2.5 py-0.5 rounded-md text-xs font-semibold bg-blue-600/10 text-blue-600">${escapeHTML(b.level)}</span>
+                            <i class="fa-solid fa-file-pdf text-rose-500 text-lg"></i>
+                        </div>
+                        <h3 class="font-bold text-base sm:text-lg leading-snug">${escapeHTML(b.title)}</h3>
+                        <p class="text-xs text-muted"><i class="fa-solid fa-layer-group mr-1"></i> ${escapeHTML(b.subject || "")}</p>
+                    </div>
+                    <a href="${escapeHTML(b.pdf_url)}" target="_blank" rel="noopener" class="btn-brand w-full py-2.5 px-4 rounded-xl text-xs sm:text-sm font-semibold text-center flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-download"></i> PDF পড়ুন / ডাউনলোড
+                    </a>
+                </div>
+            `).join("") : `<p class="text-sm text-muted col-span-full text-center py-8">কোনো বই পাওয়া যায়নি।</p>`;
+
+            // 2. Old Book Buy / Sell / Exchange
+            const exFilter = document.getElementById("exchange-filter").value;
+            const filteredExchange = appData.exchange.filter(ex => {
+                const matchType = exFilter === "ALL" || ex.exchange_type === exFilter;
+                const matchSearch = !searchQuery || (ex.book_title || "").toLowerCase().includes(searchQuery) || (ex.level || "").toLowerCase().includes(searchQuery) || (ex.location || "").toLowerCase().includes(searchQuery) || (ex.exchange_type || "").toLowerCase().includes(searchQuery);
+                return matchType && matchSearch;
+            });
+            document.getElementById("exchange-grid").innerHTML = filteredExchange.length ? filteredExchange.map(ex => `
+                <div class="surface-card rounded-2xl p-5 flex flex-col justify-between gap-4">
+                    <div class="space-y-2">
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="px-2.5 py-0.5 rounded-md text-xs font-semibold bg-emerald-500/15 text-emerald-700 dark:text-emerald-400">${escapeHTML(ex.exchange_type)}</span>
+                            <span class="text-xs font-bold text-blue-600">${escapeHTML(ex.condition || "")}</span>
+                        </div>
+                        <h3 class="font-bold text-base sm:text-lg leading-snug">${escapeHTML(ex.book_title)}</h3>
+                        <p class="text-xs text-muted"><i class="fa-solid fa-book mr-1"></i> ${escapeHTML(ex.level || "")}</p>
+                        <p class="text-xs text-muted"><i class="fa-solid fa-location-dot mr-1"></i> ${escapeHTML(ex.location || "")}</p>
+                    </div>
+                    <div class="pt-3 border-t border-theme flex items-center justify-between text-xs">
+                        <span class="font-semibold"><i class="fa-solid fa-phone mr-1 text-blue-600"></i> ${escapeHTML(ex.contact_info || "")}</span>
+                    </div>
+                </div>
+            `).join("") : `<p class="text-sm text-muted col-span-full text-center py-8">কোনো বই কেনাবেচা বা বিনিময় পোস্ট পাওয়া যায়নি।</p>`;
+
+            // 3. Routines
+            const routineGroupFilter = document.getElementById("routine-group-filter").value;
+            const filteredRoutines = appData.routines.filter(r => {
+                const matchGroup = routineGroupFilter === "ALL" || r.level === routineGroupFilter;
+                const matchSearch = !searchQuery || (r.title || "").toLowerCase().includes(searchQuery) || (r.updated_label || "").toLowerCase().includes(searchQuery) || (r.schedule_text || "").toLowerCase().includes(searchQuery);
+                return matchGroup && matchSearch;
+            });
+            document.getElementById("routines-grid").innerHTML = filteredRoutines.length ? filteredRoutines.map(r => `
+                <div class="surface-card rounded-2xl p-5 space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="px-2.5 py-0.5 rounded-md text-xs font-semibold bg-indigo-500/15 text-indigo-600 dark:text-indigo-400">${escapeHTML(r.level || "রুটিন")}</span>
+                        <span class="text-xs font-semibold text-muted">${escapeHTML(r.updated_label || "")}</span>
+                    </div>
+                    <h3 class="font-bold text-base sm:text-lg">${escapeHTML(r.title)}</h3>
+                    <p class="text-xs sm:text-sm text-muted leading-relaxed">${escapeHTML(r.schedule_text || "")}</p>
+                    ${r.routine_url ? `<a href="${escapeHTML(r.routine_url)}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-600 hover:underline"><i class="fa-solid fa-file-pdf"></i> রুটিন PDF দেখুন</a>` : ""}
+                </div>
+            `).join("") : `<p class="text-sm text-muted col-span-full text-center py-8">কোনো রুটিন পাওয়া যায়নি।</p>`;
+
+            // 4. Jobs
+            const filteredJobs = appData.circulars.filter(j => {
+                const isJob = j.type === "job";
+                const matchSector = activeJobSector === "ALL" || (j.category || "সরকারি ও স্বায়ত্তশাসিত") === activeJobSector;
+                const matchSearch = !searchQuery || (j.title || "").toLowerCase().includes(searchQuery) || (j.summary || "").toLowerCase().includes(searchQuery) || (j.full_description || "").toLowerCase().includes(searchQuery);
+                return isJob && matchSector && matchSearch;
+            });
+            document.getElementById("jobs-grid").innerHTML = filteredJobs.length ? filteredJobs.map(j => {
+                const isSaved = savedJobIds.includes(String(j.id));
+                return `
+                <article onclick="openArticle('${escapeHTML(j.id)}')"
+                         class="surface-card rounded-2xl overflow-hidden flex flex-col justify-between cursor-pointer hover:-translate-y-0.5 transition group">
+                    ${j.image_url ? `
+                        <div class="w-full h-40 overflow-hidden bg-slate-200 dark:bg-slate-800">
+                            <img src="${escapeHTML(j.image_url)}" alt="${escapeHTML(j.title)}" onerror="this.src='https://placehold.co/800x400/2563eb/ffffff?text=Job+Circular'"
+                                 class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                        </div>
+                    ` : ""}
+                    <div class="p-5 flex-1 flex flex-col justify-between gap-4">
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-amber-500/15 text-amber-700 dark:text-amber-400">
+                                    ${escapeHTML(j.category || "চাকরির বিজ্ঞপ্তি")}
+                                </span>
+                                <button type="button" onclick="toggleSaveJob(event, '${escapeHTML(j.id)}')" class="text-xs px-2 py-0.5 rounded-lg border border-theme hover:border-blue-500 cursor-pointer" title="সংরক্ষণ করুন">
+                                    <i class="${isSaved ? 'fa-solid fa-bookmark text-blue-600' : 'fa-regular fa-bookmark text-muted'}"></i>
+                                </button>
+                            </div>
+                            <h3 class="font-bold text-base sm:text-lg leading-snug group-hover:text-blue-600 transition">
+                                ${escapeHTML(j.title)}
+                            </h3>
+                            ${j.summary ? `<p class="text-xs font-medium text-muted"><i class="fa-solid fa-building mr-1 text-blue-600"></i> ${escapeHTML(j.summary)}</p>` : ""}
+                            ${j.deadline ? `<p class="text-[11px] text-rose-600 dark:text-rose-400 font-semibold">শেষ তারিখ: ${escapeHTML(j.deadline)}</p>` : ""}
+                            ${j.full_description ? `<p class="text-xs text-muted line-clamp-2 leading-relaxed">${escapeHTML(j.full_description)}</p>` : ""}
+                        </div>
+                        <div class="pt-3 border-t border-theme flex items-center justify-between gap-2">
+                            <span class="text-xs font-semibold text-blue-600 flex items-center gap-1">
+                                বিস্তারিত পড়ুন <i class="fa-solid fa-arrow-right"></i>
+                            </span>
+                            ${j.external_link ? `
+                            <a href="${escapeHTML(j.external_link)}" target="_blank" rel="noopener" onclick="event.stopPropagation()"
+                               class="btn-brand py-1.5 px-3 rounded-xl text-xs font-semibold">
+                                আবেদন <i class="fa-solid fa-arrow-up-right-from-square ml-1"></i>
+                            </a>` : ""}
+                        </div>
+                    </div>
+                </article>`;
+            }).join("") : `<p class="text-sm text-muted col-span-full text-center py-8">কোনো চাকরির বিজ্ঞপ্তি পাওয়া যায়নি।</p>`;
+
+            // 5. Admissions
+            const filteredAdmissions = appData.circulars.filter(a => {
+                const isAdmission = a.type === "admission";
+                const matchSearch = !searchQuery || (a.title || "").toLowerCase().includes(searchQuery) || (a.summary || "").toLowerCase().includes(searchQuery) || (a.full_description || "").toLowerCase().includes(searchQuery);
+                return isAdmission && matchSearch;
+            });
+            document.getElementById("admissions-grid").innerHTML = filteredAdmissions.length ? filteredAdmissions.map(a => `
+                <article onclick="openArticle('${escapeHTML(a.id)}')"
+                         class="surface-card rounded-2xl overflow-hidden flex flex-col justify-between cursor-pointer hover:-translate-y-0.5 transition group">
+                    ${a.image_url ? `
+                        <div class="w-full h-40 overflow-hidden bg-slate-200 dark:bg-slate-800">
+                            <img src="${escapeHTML(a.image_url)}" alt="${escapeHTML(a.title)}" onerror="this.src='https://placehold.co/800x400/7c3aed/ffffff?text=Admission+Circular'"
+                                 class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                        </div>
+                    ` : ""}
+                    <div class="p-5 flex-1 flex flex-col justify-between gap-4">
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-purple-500/15 text-purple-700 dark:text-purple-400">
+                                    অ্যাডমিশন বিজ্ঞপ্তি
+                                </span>
+                                ${a.deadline ? `<span class="text-[11px] text-muted">শেষ: ${escapeHTML(a.deadline)}</span>` : ""}
+                            </div>
+                            <h3 class="font-bold text-base sm:text-lg leading-snug group-hover:text-blue-600 transition">
+                                ${escapeHTML(a.title)}
+                            </h3>
+                            ${a.summary ? `<p class="text-xs font-medium text-muted"><i class="fa-solid fa-university mr-1 text-purple-600"></i> ${escapeHTML(a.summary)}</p>` : ""}
+                            ${a.full_description ? `<p class="text-xs text-muted line-clamp-2 leading-relaxed">${escapeHTML(a.full_description)}</p>` : ""}
+                        </div>
+                        <div class="pt-3 border-t border-theme flex items-center justify-between gap-2">
+                            <span class="text-xs font-semibold text-blue-600 flex items-center gap-1">
+                                বিস্তারিত পড়ুন <i class="fa-solid fa-arrow-right"></i>
+                            </span>
+                            ${a.external_link ? `
+                            <a href="${escapeHTML(a.external_link)}" target="_blank" rel="noopener" onclick="event.stopPropagation()"
+                               class="btn-brand py-1.5 px-3 rounded-xl text-xs font-semibold">
+                                ভর্তি তথ্য <i class="fa-solid fa-arrow-up-right-from-square ml-1"></i>
+                            </a>` : ""}
+                        </div>
+                    </div>
+                </article>`).join("") : `<p class="text-sm text-muted col-span-full text-center py-8">কোনো অ্যাডমিশন বিজ্ঞপ্তি পাওয়া যায়নি।</p>`;
+
+            // 6. Notices
+            const filteredNotices = appData.circulars.filter(n =>
+                n.type === "notice" && (!searchQuery || (n.title || "").toLowerCase().includes(searchQuery) || (n.full_description || "").toLowerCase().includes(searchQuery))
+            );
+            document.getElementById("notices-list").innerHTML = filteredNotices.length ? filteredNotices.map(n => `
+                <article onclick="openArticle('${escapeHTML(n.id)}')"
+                         class="surface-card rounded-2xl overflow-hidden flex flex-col cursor-pointer hover:-translate-y-0.5 transition group">
+                    ${n.image_url ? `
+                        <div class="w-full h-44 overflow-hidden bg-slate-200 dark:bg-slate-800">
+                            <img src="${escapeHTML(n.image_url)}" alt="${escapeHTML(n.title)}" onerror="this.src='https://placehold.co/800x400/2563eb/ffffff?text=Notice+Board'"
+                                 class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                        </div>
+                    ` : ""}
+                    <div class="p-5 space-y-2.5 flex-1 flex flex-col justify-between">
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="px-2.5 py-0.5 rounded-md text-xs font-semibold bg-blue-600/10 text-blue-600">
+                                    <i class="fa-solid fa-bullhorn mr-1"></i> নোটিশ
+                                </span>
+                                <span class="text-xs text-muted">${escapeHTML(n.deadline || "সাম্প্রতিক")}</span>
+                            </div>
+                            <h3 class="font-bold text-base sm:text-lg leading-snug group-hover:text-blue-600 transition">
+                                ${escapeHTML(n.title)}
+                            </h3>
+                            <p class="text-xs sm:text-sm text-muted line-clamp-2 leading-relaxed">${escapeHTML(n.full_description || n.summary || "")}</p>
+                        </div>
+                        <div class="pt-2 border-t border-theme flex items-center justify-between text-xs font-semibold text-blue-600">
+                            <span>সম্পূর্ণ বিবরণ পড়ুন <i class="fa-solid fa-arrow-right ml-1"></i></span>
+                            <span class="text-muted font-normal">${estimateReadingTime(n.full_description || "")}</span>
+                        </div>
+                    </div>
+                </article>
+            `).join("") : `<p class="text-sm text-muted col-span-full text-center py-8">কোনো নোটিশ পাওয়া যায়নি।</p>`;
+        }
+
+        // =========================================================
+        // FULL-PAGE BLOG / ARTICLE READER
+        // =========================================================
+        function estimateReadingTime(text) {
+            const words = (text || "").trim().split(/\s+/).length;
+            const mins = Math.max(1, Math.ceil(words / 140));
+            const bnDigits = ["০", "১", "২", "৩", "৪", "৫", "৬", "৭", "৮", "৯"];
+            const bnMins = String(mins).replace(/\d/g, d => bnDigits[d]);
+            return `${bnMins} মিনিট পঠন`;
+        }
+
+        function formatParagraphs(text) {
+            if (!text) return "<p>বিস্তারিত তথ্য শীঘ্রই হালনাগাদ করা হবে।</p>";
+            return text
+                .split(/\n+/)
+                .filter(p => p.trim().length > 0)
+                .map(p => `<p>${escapeHTML(p.trim())}</p>`)
+                .join("");
+        }
+
+        function copyArticleLink() {
+            const tempInput = document.createElement("input");
+            tempInput.value = window.location.href;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            tempInput.setSelectionRange(0, 99999);
+            try {
+                document.execCommand("copy");
+                showToast("আর্টিকেল লিংক কপি হয়েছে!");
+            } catch (e) {
+                showToast("লিংক কপি করা সম্ভব হয়নি।");
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        function renderArticleReader(id) {
+            const container = document.getElementById("article-reader-content");
+            const relatedGrid = document.getElementById("related-articles-grid");
+            const item = appData.circulars.find(c => String(c.id) === String(id));
+
+            if (!item) {
+                container.innerHTML = `
+                    <div class="text-center py-12 space-y-4">
+                        <i class="fa-solid fa-file-circle-question text-4xl text-muted"></i>
+                        <h2 class="text-xl font-bold">বিজ্ঞপ্তিটি খুঁজে পাওয়া যায়নি</h2>
+                        <button type="button" onclick="closeArticleReader()" class="btn-brand px-5 py-2.5 rounded-xl text-sm font-semibold cursor-pointer">মূল পাতায় ফিরে যান</button>
+                    </div>
+                `;
+                relatedGrid.innerHTML = "";
+                return;
+            }
+
+            const isJob = item.type === "job";
+            const isAdmission = item.type === "admission";
+            const badgeText = isAdmission ? "অ্যাডমিশন বিজ্ঞপ্তি" : (isJob ? "চাকরির বিজ্ঞপ্তি" : "নোটিশ");
+            const badgeClass = isAdmission
+                ? "bg-purple-500/15 text-purple-700 dark:text-purple-400"
+                : (isJob ? "bg-amber-500/15 text-amber-700 dark:text-amber-400" : "bg-blue-600/10 text-blue-600");
+            const bodyText = item.full_description || item.summary || "";
+            const readTime = estimateReadingTime(bodyText);
+
+            const articleSchemaEl = document.getElementById("article-schema");
+            if (articleSchemaEl) {
+                articleSchemaEl.textContent = JSON.stringify({
+                    "@context": "https://schema.org",
+                    "@type": "NewsArticle",
+                    "headline": item.title,
+                    "description": bodyText.slice(0, 160),
+                    "image": item.image_url ? [item.image_url] : [],
+                    "publisher": {
+                        "@type": "Organization",
+                        "name": "একাডেমি আড্ডা"
+                    }
+                });
+            }
+
+            container.innerHTML = `
+                <div class="space-y-4 border-b border-theme pb-6">
+                    <div class="flex flex-wrap items-center gap-2.5 text-xs font-semibold">
+                        <span class="px-3 py-1 rounded-full ${badgeClass}">
+                            <i class="fa-solid ${isJob || isAdmission ? 'fa-briefcase' : 'fa-bullhorn'} mr-1"></i> ${badgeText}
+                        </span>
+                        ${item.deadline ? `
+                        <span class="text-muted flex items-center gap-1">
+                            <i class="fa-regular fa-calendar"></i> ${escapeHTML(item.deadline)}
+                        </span>` : ""}
+                        <span class="text-muted">•</span>
+                        <span class="text-muted flex items-center gap-1">
+                            <i class="fa-regular fa-clock"></i> ${readTime}
+                        </span>
+                    </div>
+
+                    <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold leading-snug tracking-tight">
+                        ${escapeHTML(item.title)}
+                    </h1>
+
+                    <div class="flex items-center gap-2.5 text-xs sm:text-sm text-muted">
+                        <div class="w-9 h-9 rounded-full bg-blue-600/10 text-blue-600 flex items-center justify-center font-bold shrink-0">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <div>
+                            <p class="font-semibold" style="color: var(--text-primary);">${escapeHTML(item.summary || "একাডেমি আড্ডা ডেস্ক")}</p>
+                            <p class="text-xs text-muted">${escapeHTML(item.category || badgeText)}</p>
+                        </div>
+                    </div>
+                </div>
+
+                ${item.image_url ? `
+                    <figure class="rounded-2xl overflow-hidden border border-theme bg-slate-100 dark:bg-slate-900">
+                        <img src="${escapeHTML(item.image_url)}" alt="${escapeHTML(item.title)}" onerror="this.src='https://placehold.co/1000x500/2563eb/ffffff?text=Academy+Adda'"
+                             class="w-full max-h-[440px] object-cover">
+                    </figure>
+                ` : ""}
+
+                <div class="bg-accent-soft border border-theme rounded-2xl p-4 sm:p-5 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm">
+                    ${item.summary ? `
+                    <div>
+                        <span class="text-muted block text-xs">প্রতিষ্ঠান / সারসংক্ষেপ:</span>
+                        <span class="font-bold">${escapeHTML(item.summary)}</span>
+                    </div>` : ""}
+                    ${item.deadline ? `
+                    <div>
+                        <span class="text-muted block text-xs">${(isJob || isAdmission) ? 'আবেদনের শেষ তারিখ:' : 'প্রকাশের তারিখ:'}</span>
+                        <span class="font-bold ${(isJob || isAdmission) ? 'text-rose-600 dark:text-rose-400' : ''}">${escapeHTML(item.deadline)}</span>
+                    </div>` : ""}
+                    ${item.meta_info ? `
+                    <div class="sm:col-span-2">
+                        <span class="text-muted block text-xs">অতিরিক্ত তথ্য:</span>
+                        <span class="font-bold">${escapeHTML(item.meta_info)}</span>
+                    </div>` : ""}
+                </div>
+
+                <div class="article-prose pt-1">
+                    ${formatParagraphs(bodyText)}
+                </div>
+
+                <div class="pt-5 border-t border-theme flex flex-wrap items-center justify-between gap-3">
+                    ${item.external_link ? `
+                        <a href="${escapeHTML(item.external_link)}" target="_blank" rel="noopener noreferrer"
+                           class="btn-brand px-6 py-3 rounded-xl text-sm font-bold inline-flex items-center gap-2 shadow-md">
+                            <span>আবেদন / মূল বিজ্ঞপ্তি লিংক</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    ` : `
+                        <span class="text-xs text-muted"><i class="fa-solid fa-circle-check text-emerald-500 mr-1"></i> একাডেমি আড্ডা</span>
+                    `}
+
+                    <button type="button" onclick="copyArticleLink()" class="px-4 py-2.5 rounded-xl surface-card text-xs sm:text-sm font-semibold flex items-center gap-2 hover:border-blue-500 transition cursor-pointer">
+                        <i class="fa-solid fa-link text-blue-600"></i> লিংক কপি করুন
+                    </button>
+                </div>
+            `;
+
+            const relatedItems = appData.circulars.filter(c => String(c.id) !== String(id)).slice(0, 4);
+            relatedGrid.innerHTML = relatedItems.map(rel => {
+                const relLabel = rel.type === "admission" ? "অ্যাডমিশন" : (rel.type === "job" ? "চাকরি" : "নোটিশ");
+                return `
+                <article onclick="openArticle('${escapeHTML(rel.id)}')"
+                         class="surface-card rounded-2xl p-4 cursor-pointer hover:-translate-y-0.5 transition flex flex-col justify-between gap-3">
+                    <div class="space-y-1.5">
+                        <span class="inline-block px-2.5 py-0.5 rounded-md text-[11px] font-semibold ${rel.type !== 'notice' ? 'bg-amber-500/15 text-amber-700 dark:text-amber-400' : 'bg-blue-600/10 text-blue-600'}">
+                            ${relLabel}
+                        </span>
+                        <h4 class="font-bold text-sm sm:text-base line-clamp-2 hover:text-blue-600 transition">
+                            ${escapeHTML(rel.title)}
+                        </h4>
+                    </div>
+                    <div class="flex items-center justify-between text-xs text-muted pt-1 border-t border-theme">
+                        <span>${escapeHTML(rel.deadline || "সাম্প্রতিক")}</span>
+                        <span class="text-blue-600 font-semibold">পড়ুন <i class="fa-solid fa-arrow-right ml-0.5"></i></span>
+                    </div>
+                </article>`;
+            }).join("");
+        }
+
+        // =========================================================
+        // ADMIN PANEL & FULL CRUD (CREATE, READ, UPDATE, DELETE)
+        // =========================================================
+        function togglePasswordVisibility() {
+            const input = document.getElementById("admin-password-input");
+            const icon = document.getElementById("pwd-eye-icon");
+            if (input.type === "password") {
+                input.type = "text";
+                icon.classList.replace("fa-eye", "fa-eye-slash");
+            } else {
+                input.type = "password";
+                icon.classList.replace("fa-eye-slash", "fa-eye");
+            }
+        }
+
+        function handleAdminLogin(e) {
+            e.preventDefault();
+            const val = document.getElementById("admin-password-input").value.trim();
+            const errEl = document.getElementById("admin-login-error");
+            if (val === ADMIN_PASS) {
+                sessionStorage.setItem("welfare_admin_auth", "true");
+                errEl.classList.add("hidden");
+                verifyAdminSession();
+                showToast("অ্যাডমিন প্যানেলে স্বাগতম!");
+            } else {
+                errEl.classList.remove("hidden");
+            }
+        }
+
+        function verifyAdminSession() {
+            const isAuth = sessionStorage.getItem("welfare_admin_auth") === "true";
+            const loginView = document.getElementById("admin-login-view");
+            const dashView = document.getElementById("admin-dashboard-view");
+            if (isAuth) {
+                loginView.classList.add("hidden");
+                dashView.classList.remove("hidden");
+                dashView.classList.add("flex");
+                document.getElementById("admin-sql-textarea").value = SUPABASE_SQL_CODE;
+                document.getElementById("sb-url-input").value = getSupabaseUrl();
+                document.getElementById("sb-key-input").value = getSupabaseKey();
+                renderAdminLists();
+            } else {
+                dashView.classList.add("hidden");
+                dashView.classList.remove("flex");
+                loginView.classList.remove("hidden");
+            }
+        }
+
+        function adminLogout() {
+            sessionStorage.removeItem("welfare_admin_auth");
+            verifyAdminSession();
+            showToast("লগআউট সম্পন্ন হয়েছে");
+        }
+
+        function switchAdminTab(tab) {
+            document.querySelectorAll(".adm-section").forEach(s => {
+                s.classList.add("hidden");
+                s.classList.remove("grid");
+            });
+            const target = document.getElementById(`adm-sec-${tab}`);
+            if (target) {
+                target.classList.remove("hidden");
+                if (tab !== "exchange") target.classList.add("grid");
+            }
+            document.querySelectorAll(".adm-tab-btn").forEach(b => {
+                b.classList.remove("bg-blue-600", "text-white");
+                b.classList.add("bg-slate-900", "text-slate-300");
+            });
+            const active = document.getElementById(`adm-tab-${tab}`);
+            if (active) {
+                active.classList.remove("bg-slate-900", "text-slate-300");
+                active.classList.add("bg-blue-600", "text-white");
+            }
+        }
+
+        function resetAdminForm(section) {
+            const form = document.getElementById(`adm-form-${section}`);
+            if (form) form.reset();
+            const editInput = document.getElementById(`${section}-edit-id`);
+            if (editInput) editInput.value = "";
+            if (section === "circulars") {
+                document.getElementById("adm-circular-form-title").textContent = "নতুন পোস্ট প্রকাশ করুন";
+                document.getElementById("adm-circular-submit-btn").textContent = "পোস্ট প্রকাশ করুন";
+                const prev = document.getElementById("circular-img-preview");
+                if (prev) { prev.src = ""; prev.classList.add("hidden"); }
+            } else if (section === "books") {
+                document.getElementById("adm-book-form-title").textContent = "নতুন PDF বই যুক্ত করুন";
+                document.getElementById("adm-book-submit-btn").textContent = "বই সেভ করুন";
+            } else if (section === "routines") {
+                document.getElementById("adm-routine-form-title").textContent = "নতুন ক্লাস রুটিন যুক্ত করুন";
+                document.getElementById("adm-routine-submit-btn").textContent = "রুটিন সেভ করুন";
+            }
+        }
+
+        function adminEditItem(section, id) {
+            const item = appData[section].find(x => String(x.id) === String(id));
+            if (!item) return;
+            const form = document.getElementById(`adm-form-${section}`);
+            if (!form) return;
+
+            document.getElementById(`${section}-edit-id`).value = item.id;
+            Object.keys(item).forEach(key => {
+                const field = form.elements[key];
+                if (field) {
+                    if (field.type === "checkbox") field.checked = Boolean(item[key]);
+                    else field.value = item[key] || "";
+                }
+            });
+
+            if (section === "circulars") {
+                document.getElementById("adm-circular-form-title").textContent = "পোস্ট এডিট করুন";
+                document.getElementById("adm-circular-submit-btn").textContent = "আপডেট সেভ করুন";
+                const prev = document.getElementById("circular-img-preview");
+                if (item.image_url && prev) { prev.src = item.image_url; prev.classList.remove("hidden"); }
+            } else if (section === "books") {
+                document.getElementById("adm-book-form-title").textContent = "বই এডিট করুন";
+                document.getElementById("adm-book-submit-btn").textContent = "আপডেট সেভ করুন";
+            } else if (section === "routines") {
+                document.getElementById("adm-routine-form-title").textContent = "রুটিন এডিট করুন";
+                document.getElementById("adm-routine-submit-btn").textContent = "আপডেট সেভ করুন";
+            }
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        function handleAdminImageUpload(event, targetInputId, previewImgId) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const img = new Image();
+                img.onload = function() {
+                    const canvas = document.createElement("canvas");
+                    const MAX_W = 900;
+                    const scale = Math.min(1, MAX_W / img.width);
+                    canvas.width = img.width * scale;
+                    canvas.height = img.height * scale;
+                    const ctx = canvas.getContext("2d");
+                    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+                    const compressedDataUrl = canvas.toDataURL("image/jpeg", 0.78);
+
+                    const urlInput = document.getElementById(targetInputId);
+                    const previewEl = document.getElementById(previewImgId);
+                    if (urlInput) urlInput.value = compressedDataUrl;
+                    if (previewEl) {
+                        previewEl.src = compressedDataUrl;
+                        previewEl.classList.remove("hidden");
+                    }
+                    showToast("ছবি যুক্ত হয়েছে!");
+                };
+                img.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        async function adminSaveItem(e, section) {
+            e.preventDefault();
+            const fd = new FormData(e.target);
+            const editId = fd.get("edit_id");
+            const payload = {};
+            fd.forEach((v, k) => { if (k !== "edit_id") payload[k] = v; });
+            if (section === "circulars") {
+                payload.is_ticker = fd.get("is_ticker") === "on";
+            }
+
+            const tableMap = {
+                circulars: "circulars_notices",
+                books: "pdf_resources",
+                routines: "routines",
+                exchange: "book_exchanges"
+            };
+
+            if (editId) {
+                const idx = appData[section].findIndex(x => String(x.id) === String(editId));
+                if (idx > -1) {
+                    appData[section][idx] = { ...appData[section][idx], ...payload };
+                }
+                if (supabaseClient && !String(editId).startsWith("c_") && !String(editId).startsWith("b_") && !String(editId).startsWith("r_") && !String(editId).startsWith("e_")) {
+                    try {
+                        await supabaseClient.from(tableMap[section]).update(payload).eq("id", editId);
+                    } catch (err) {}
+                }
+                showToast("সফলভাবে আপডেট হয়েছে!");
+            } else {
+                const localId = section[0] + "_" + Date.now();
+                const record = { id: localId, ...payload };
+                if (supabaseClient) {
+                    try {
+                        const { data } = await supabaseClient.from(tableMap[section]).insert([payload]).select().single();
+                        if (data && data.id) record.id = data.id;
+                    } catch (err) {}
+                }
+                appData[section].unshift(record);
+                showToast("সফলভাবে প্রকাশিত হয়েছে!");
+            }
+
+            saveLocalData();
+            resetAdminForm(section);
+            renderAdminLists();
+            renderPublicData();
+        }
+
+        async function adminDeleteItem(section, id) {
+            appData[section] = appData[section].filter(x => String(x.id) !== String(id));
+            saveLocalData();
+            if (supabaseClient) {
+                const tableMap = {
+                    circulars: "circulars_notices",
+                    books: "pdf_resources",
+                    routines: "routines",
+                    exchange: "book_exchanges"
+                };
+                try {
+                    await supabaseClient.from(tableMap[section]).delete().eq("id", id);
+                } catch (err) {}
+            }
+            renderAdminLists();
+            renderPublicData();
+            showToast("আইটেম মুছে ফেলা হয়েছে");
+        }
+
+        function renderAdminLists() {
+            document.getElementById("adm-list-circulars").innerHTML = appData.circulars.map(c => `
+                <div class="p-3.5 rounded-xl bg-slate-950 border border-slate-800 flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3 min-w-0">
+                        ${c.image_url ? `<img src="${escapeHTML(c.image_url)}" class="w-12 h-12 rounded-lg object-cover shrink-0">` : ""}
+                        <div class="min-w-0">
+                            <p class="font-semibold text-sm text-white truncate">${escapeHTML(c.title)}</p>
+                            <p class="text-xs text-slate-400 truncate">${escapeHTML(c.type)} • ${escapeHTML(c.category || "")} • ${escapeHTML(c.deadline || "")}</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-1.5 shrink-0">
+                        <button type="button" onclick="adminEditItem('circulars', '${escapeHTML(c.id)}')" class="px-2.5 py-1.5 rounded-lg bg-blue-600/20 text-blue-300 hover:bg-blue-600 hover:text-white text-xs cursor-pointer">এডিট</button>
+                        <button type="button" onclick="adminDeleteItem('circulars', '${escapeHTML(c.id)}')" class="px-2.5 py-1.5 rounded-lg bg-rose-600/20 text-rose-400 hover:bg-rose-600 hover:text-white text-xs cursor-pointer">ডিলিট</button>
+                    </div>
+                </div>
+            `).join("");
+
+            document.getElementById("adm-list-books").innerHTML = appData.books.map(b => `
+                <div class="p-3.5 rounded-xl bg-slate-950 border border-slate-800 flex items-center justify-between gap-3">
+                    <div class="min-w-0">
+                        <p class="font-semibold text-sm text-white truncate">${escapeHTML(b.title)}</p>
+                        <p class="text-xs text-slate-400">${escapeHTML(b.level)} • ${escapeHTML(b.subject || "")}</p>
+                    </div>
+                    <div class="flex items-center gap-1.5 shrink-0">
+                        <button type="button" onclick="adminEditItem('books', '${escapeHTML(b.id)}')" class="px-2.5 py-1.5 rounded-lg bg-blue-600/20 text-blue-300 hover:bg-blue-600 hover:text-white text-xs cursor-pointer">এডিট</button>
+                        <button type="button" onclick="adminDeleteItem('books', '${escapeHTML(b.id)}')" class="px-2.5 py-1.5 rounded-lg bg-rose-600/20 text-rose-400 hover:bg-rose-600 hover:text-white text-xs cursor-pointer">ডিলিট</button>
+                    </div>
+                </div>
+            `).join("");
+
+            document.getElementById("adm-list-routines").innerHTML = appData.routines.map(r => `
+                <div class="p-3.5 rounded-xl bg-slate-950 border border-slate-800 flex items-center justify-between gap-3">
+                    <div class="min-w-0">
+                        <p class="font-semibold text-sm text-white truncate">${escapeHTML(r.title)}</p>
+                        <p class="text-xs text-slate-400 truncate">${escapeHTML(r.level)} • ${escapeHTML(r.updated_label || "")}</p>
+                    </div>
+                    <div class="flex items-center gap-1.5 shrink-0">
+                        <button type="button" onclick="adminEditItem('routines', '${escapeHTML(r.id)}')" class="px-2.5 py-1.5 rounded-lg bg-blue-600/20 text-blue-300 hover:bg-blue-600 hover:text-white text-xs cursor-pointer">এডিট</button>
+                        <button type="button" onclick="adminDeleteItem('routines', '${escapeHTML(r.id)}')" class="px-2.5 py-1.5 rounded-lg bg-rose-600/20 text-rose-400 hover:bg-rose-600 hover:text-white text-xs cursor-pointer">ডিলিট</button>
+                    </div>
+                </div>
+            `).join("");
+
+            document.getElementById("adm-list-exchange").innerHTML = appData.exchange.map(ex => `
+                <div class="p-3.5 rounded-xl bg-slate-950 border border-slate-800 flex items-center justify-between gap-3">
+                    <div class="min-w-0">
+                        <p class="font-semibold text-sm text-white truncate">${escapeHTML(ex.book_title)}</p>
+                        <p class="text-xs text-slate-400">${escapeHTML(ex.level || "")} • ${escapeHTML(ex.exchange_type || "")} • ${escapeHTML(ex.location || "")} (${escapeHTML(ex.contact_info || "")})</p>
+                    </div>
+                    <button type="button" onclick="adminDeleteItem('exchange', '${escapeHTML(ex.id)}')" class="px-3 py-1.5 rounded-lg bg-rose-600/20 text-rose-400 hover:bg-rose-600 hover:text-white text-xs shrink-0 cursor-pointer">ডিলিট</button>
+                </div>
+            `).join("");
+        }
+
+        function copyAdminSqlScript() {
+            const ta = document.getElementById("admin-sql-textarea");
+            ta.select();
+            ta.setSelectionRange(0, 99999);
+            try {
+                document.execCommand("copy");
+                showToast("SQL স্ক্রিপ্ট কপি হয়েছে!");
+            } catch (e) {
+                showToast("কপি করতে সমস্যা হয়েছে।");
+            }
+        }
+
+        // =========================================================
+        // SUPABASE LIVE SYNC (WITH PRE-CONFIGURED DEFAULTS)
+        // =========================================================
+        function saveSupabaseConfig(e) {
+            e.preventDefault();
+            const url = document.getElementById("sb-url-input").value.trim();
+            const key = document.getElementById("sb-key-input").value.trim();
+            localStorage.setItem("welfare_sb_url", url);
+            localStorage.setItem("welfare_sb_key", key);
+            initSupabase();
+            showToast("Supabase সংযোগ সংরক্ষিত হয়েছে!");
+        }
+
+        async function initSupabase() {
+            const url = getSupabaseUrl();
+            const key = getSupabaseKey();
+            if (!url || !key || !window.supabase) return;
+
+            try {
+                const urlInput = document.getElementById("sb-url-input");
+                const keyInput = document.getElementById("sb-key-input");
+                if (urlInput) urlInput.value = url;
+                if (keyInput) keyInput.value = key;
+
+                supabaseClient = window.supabase.createClient(url, key);
+                const badge = document.getElementById("supabase-status-badge");
+
+                const [cRes, bRes, rRes, eRes] = await Promise.all([
+                    supabaseClient.from("circulars_notices").select("*").order("created_at", { ascending: false }),
+                    supabaseClient.from("pdf_resources").select("*").order("created_at", { ascending: false }),
+                    supabaseClient.from("routines").select("*").order("created_at", { ascending: false }),
+                    supabaseClient.from("book_exchanges").select("*").order("created_at", { ascending: false })
+                ]);
+
+                if (cRes.error || bRes.error || rRes.error || eRes.error) {
+                    if (badge) {
+                        badge.textContent = "লোকাল ও ডেমো মোড (SQL যাচাই করুন)";
+                        badge.className = "text-[11px] px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-300";
+                    }
+                    return;
+                }
+
+                if (cRes.data && cRes.data.length) appData.circulars = cRes.data;
+                if (bRes.data && bRes.data.length) appData.books = bRes.data;
+                if (rRes.data && rRes.data.length) appData.routines = rRes.data;
+                if (eRes.data && eRes.data.length) appData.exchange = eRes.data;
+
+                saveLocalData();
+                renderPublicData();
+                renderAdminLists();
+
+                if (badge) {
+                    badge.textContent = "Supabase লাইভ সিঙ্ক সক্রিয়";
+                    badge.className = "text-[11px] px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300";
+                }
+            } catch (err) {
+                const badge = document.getElementById("supabase-status-badge");
+                if (badge) {
+                    badge.textContent = "লোকাল ও ডেমো মোড সক্রিয়";
+                    badge.className = "text-[11px] px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-300";
+                }
+            }
+        }
+
+        // =========================================================
+        // HELPERS
+        // =========================================================
+        function escapeHTML(str) {
+            if (str === null || str === undefined) return "";
+            return String(str)
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#039;");
+        }
+
+        function showToast(msg) {
+            const box = document.getElementById("toast-box");
+            document.getElementById("toast-message").textContent = msg;
+            box.classList.remove("hidden");
+            box.classList.add("flex");
+            setTimeout(() => {
+                box.classList.add("hidden");
+                box.classList.remove("flex");
+            }, 2800);
+        }
+
+        window.addEventListener("hashchange", checkRoute);
+        window.addEventListener("popstate", checkRoute);
+        window.addEventListener("DOMContentLoaded", () => {
+            const yr = new Date().getFullYear();
+            document.getElementById("year").textContent = yr;
+            const rYr = document.getElementById("reader-year");
+            if (rYr) rYr.textContent = yr;
+            const savedTheme = localStorage.getItem("welfare_display_theme") || "light";
+            setTheme(savedTheme);
+            checkRoute();
+            initSupabase();
+        });
+    </script>
+</body>
+</html>
